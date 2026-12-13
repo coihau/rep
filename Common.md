@@ -4,6 +4,8 @@ _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. M�
 
 Mỗi buổi học nằm trong một file riêng. File này là mục lục và tổng hợp kết quả của tất cả các buổi.
 
+**Đánh giá học viên:** điểm mạnh, điểm yếu, lỗi lặp lại và ưu tiên luyện tập nằm trong [Đánh giá học viên.md](<Đánh giá học viên.md>). AI nên đọc file này trước khi hỗ trợ học, và cập nhật nó sau mỗi buổi mới.
+
 **Ký hiệu trong các file:** ✅ đáp án đúng · _(bạn chọn: …)_ lựa chọn của bạn ở câu làm sai · 💡 giải thích · ✍️ bài viết của bạn · 🗣️ bản ghi bài nói · 🎤 điểm AI chấm · 📝 nhận xét của AI
 
 ## Danh sách buổi học
