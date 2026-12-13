@@ -35,7 +35,7 @@
 - **Nghe nhầm cặp tối thiểu:** feel/fill, pull/pool, full/fool, tan/ten.
 - **Nhầm âm của từ:** cho "should" là /uː/ (đúng là /ʊ/); chọn "blood" cùng âm với "should" (đúng là "wood").
 - **Đọc /æ/ chưa chuẩn:** "bad" được 74, "pat" được 68 điểm.
-- **Trọng âm sai** ở từ ghép và từ nhiều âm tiết: BOOKshelf, creATive và một từ 4 âm tiết đều 0 điểm.
+- **Trọng âm sai** ở từ ghép và từ nhiều âm tiết: BOOKshelf, creATive, geOGraphy đều 0 điểm.
 - **Nhấn câu:** hay chọn động từ thay vì danh từ mang thông tin chính ("sent" thay vì "message"); bỏ sót từ nội dung ("wood").
 
 ### 2. Trật tự từ khi sắp xếp hoặc tự đặt câu
@@ -72,6 +72,53 @@
 - cover / wardrobe
 - secondary school / playground
 - Dạng "chọn TẤT CẢ đáp án đúng": thường bỏ sót một đáp án.
+
+## Nhật ký nhận xét theo buổi
+
+### Buổi 1 – Phát âm /ɪ/ vs /iː/ · 43/57 (75%)
+- Nghe phân biệt âm tốt (23/24), chỉ nhầm fill → feel.
+- Đọc từ đơn yếu: sit 53, seat 55, ship 35, sheep 22, live 0, leave 28 điểm.
+- Đếm âm trong câu sai (Bài 4: 2/5); đọc câu "His feet fit in these new shoes." 0 điểm.
+- Trọng âm từ tốt, trừ geOGraphy (0 điểm).
+
+### Buổi 2 – Từ vựng School life · 122/147 (83%)
+- Nhớ nghĩa từ tốt, nhưng nhầm lesson/homework/exam, history/geography.
+- Sắp xếp câu sai nhiều: tính từ sở hữu ("subject favourite"), mạo từ, thứ tự cụm nơi chốn – thời gian.
+- True/False/Not Given: nhầm Not Given với True/False ở 4 câu.
+- Bài viết 69, 70, 52 điểm: lỗi chữ hoa ("i"), chính tả (allway, dowload, parth), "join to workshop".
+
+### Buổi 3 – Ngữ pháp Present Simple + trạng từ tần suất · 79/92 (86%)
+- Nắm chắc quy tắc chia động từ khi chọn đáp án.
+- Sai vị trí trạng từ khi có phủ định ("usually does not", "doesn't sometimes") và trong câu hỏi ("How does often").
+- Chọn trạng từ theo tần suất ("năm ngày một tuần" → usually) còn nhầm.
+- Viết 67, 70 điểm: "I does not", "forget check", "before go". Nói 58 điểm.
+
+### Buổi 4 – Phát âm /ʊ/ vs /uː/ · 29/44 (66%) – buổi yếu nhất
+- Nghe nhầm pull/pool, full/fool; xếp "should" vào /uː/.
+- Đọc từ đơn: book 21, room 55, cook 74, pool 40, good 33, food 44 điểm.
+- Trọng âm từ tốt, trừ BOOKshelf (0 điểm).
+
+### Buổi 5 – Từ vựng Home and rooms · 148/158 (94%)
+- Từ vựng và đọc hiểu rất tốt.
+- Nhầm phân loại: "sink" không phải đồ nội thất; kitchen sink / bathroom sink; cover / wardrobe.
+- Viết 52, 63, 62, 63 điểm: "They are two armchair", "self" (shelf), câu thiếu động từ, "carpet not dirty on floor".
+
+### Buổi 6 – Ngữ pháp Possessive case + giới từ chỉ nơi chốn · 99/107 (93%)
+- Trắc nghiệm sở hữu cách và giới từ gần như đúng hết.
+- Sắp xếp câu dài vẫn sai: "the the microwave", "in kitchen", đảo thứ tự cụm giới từ.
+- True/False/Not Given: sai khi cần suy luận (căn hộ bên cạnh → cùng tòa nhà) và nhầm behind / in front of.
+- Nhận xét AI chấm bài viết (59, 61 điểm): chưa dùng sở hữu cách theo yêu cầu, viết ít câu hơn đề (3 thay vì 4–5), viết hoa sai "My Bed".
+- Nhận xét AI chấm bài nói (52 điểm): tốc độ 42 từ/phút, cần tăng lên 100–150 từ/phút.
+
+### Buổi 7 – Phát âm /e/ vs /æ/ · 42/47 (89%)
+- Tiến bộ rõ: đọc từ đơn đạt 90–97 điểm, trừ bad 74 và pat 68 (âm /æ/).
+- Nghe nhầm tan → /e/.
+- Nhấn câu: chọn "sent" thay vì "message".
+- Trọng âm từ: creATive 0 điểm, các từ khác 100.
+
+## Đã khắc phục
+
+- _(Chưa có. Chuyển lỗi vào đây khi nó không còn xuất hiện trong 2 buổi liên tiếp có dạng bài tương ứng.)_
 
 ## Ưu tiên luyện tập
 
