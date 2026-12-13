@@ -151,27 +151,21 @@ His pencil case is on his desk. Can you see it?
 Âm /ɪ/: lưỡi thư giãn, miệng hơi mở, phát âm nhanh. Âm /iː/: lưỡi nâng cao phía trước, môi mở rộng, kéo dài âm.
 
 **Câu 1.** sit
-- 🎤 Điểm bạn đạt: 53/100
 - 💡 Mục tiêu: /ɪ/ — ngắn, thư giãn. Miệng hơi hé mở.
 
 **Câu 2.** seat
-- 🎤 Điểm bạn đạt: 55/100
 - 💡 Mục tiêu: /iː/ — dài, môi mở rộng. Giữ nguyên âm.
 
 **Câu 3.** ship
-- 🎤 Điểm bạn đạt: 35/100
 - 💡 Mục tiêu: /ɪ/ — nguyên âm ngắn sau âm /ʃ/.
 
 **Câu 4.** sheep
-- 🎤 Điểm bạn đạt: 22/100
 - 💡 Mục tiêu: /iː/ — nguyên âm dài, môi mở rộng như đang cười.
 
 **Câu 5.** live
-- 🎤 Điểm bạn đạt: 0/100
 - 💡 Mục tiêu: /ɪ/ — chú ý cách phát âm: "live" (động từ) = /lɪv/, không phải /laɪv/.
 
 **Câu 6.** leave
-- 🎤 Điểm bạn đạt: 28/100
 - 💡 Mục tiêu: /iː/ — nguyên âm dài, khác với "live".
 
 #### Bài 2. Nghe câu và chọn từ được nhấn mạnh nhất (nói to hơn, dài hơn). Mỗi câu chỉ có MỘT từ nhấn chính. _(kết quả: 6/6)_
@@ -214,32 +208,26 @@ Trọng âm từ quyết định nhịp điệu tiếng Anh. Âm tiết được
 
 **Câu 1.** PLAYground  
 /ˈpleɪɡraʊnd/
-- 🎤 Điểm bạn đạt: 100/100
 - 💡 Từ 2 âm tiết, trọng âm đầu.
 
 **Câu 2.** canTEEN  
 /kænˈtiːn/
-- 🎤 Điểm bạn đạt: 100/100
 - 💡 2 âm tiết, trọng âm hai
 
 **Câu 3.** LIbrary  
 /ˈlaɪbrəri/
-- 🎤 Điểm bạn đạt: 100/100
 - 💡 3 âm tiết, trọng âm đầu
 
 **Câu 4.** sciENtist  
 /ˈsaɪəntɪst/
-- 🎤 Điểm bạn đạt: 100/100
 - 💡 3 âm tiết, trọng âm đầu
 
 **Câu 5.** geOGraphy  
 /dʒiˈɒɡrəfi/
-- 🎤 Điểm bạn đạt: 0/100
 - 💡 4 âm tiết, trọng âm 2
 
 **Câu 6.** eduCAtion  
 /ˌedʒuˈkeɪʃn/
-- 🎤 Điểm bạn đạt: 100/100
 - 💡 4 âm tiết, hậu tố -tion, trọng âm ba (trước hậu tố)
 
 #### Bài 4. Chọn đáp án đúng. Mỗi câu hỏi kiểm tra khả năng phân biệt âm /ɪ/ và /iː/ trong ngữ cảnh. _(kết quả: 2/5)_
@@ -280,19 +268,14 @@ D. leave /liːv/
 #### Bài 5. Đọc to từng câu. Mỗi câu chứa CẢ HAI âm /ɪ/ và /iː/. _(kết quả: 2/5)_
 
 **Câu 1.** I sit in my seat.
-- 🎤 Điểm bạn đạt: 85/100
 
 **Câu 2.** The ship carries sheep.
-- 🎤 Điểm bạn đạt: 54/100
 
 **Câu 3.** I feel happy when I fill my backpack with books.
-- 🎤 Điểm bạn đạt: 85/100
 
 **Câu 4.** His feet fit in these new shoes.
-- 🎤 Điểm bạn đạt: 0/100
 
 **Câu 5.** Ben wants to leave, but Ella wants to live near the school and read in the library.
-- 🎤 Điểm bạn đạt: 72/100
 
 #### Bài 6. Nghe đoạn hội thoại giữa Mia và Ben. Lặp lại từng câu ngay sau khi nghe. Bắt chước giọng nói, nhịp điệu, và ngữ điệu. _(kết quả: 5/5)_
 
@@ -443,32 +426,26 @@ feet /fiːt/ · seat /siːt/
 **Câu 1.** Where do Sam and Ella eat breakfast?
 - Lựa chọn: A. laboratory | B. library | C. playground | D. canteen
 - ✅ **Đáp án: canteen**
-- 💡 Đoạn văn nói: "They walk to the canteen and enjoy a hot meal." (Canteen (nhà ăn) là nơi họ ăn sáng.)
 
 **Câu 2.** What type of school do Sam and Ella attend?
 - Lựa chọn: A. day school | B. science school | C. boarding school | D. study school
 - ✅ **Đáp án: boarding school**
-- 💡 Đoạn văn nói: "arrive early at their boarding school." (Họ học tại trường nội trú.)
 
 **Câu 3.** Which is the first lesson of the day?
 - Lựa chọn: A. maths | B. geography | C. study | D. science
 - ✅ **Đáp án: science**
-- 💡 Đoạn văn nói: "Their first lesson is science." (Môn khoa học là tiết đầu tiên.)
 
 **Câu 4.** Where do Sam and Ella go during break time?
 - Lựa chọn: A. library | B. canteen | C. laboratory | D. playground
 - ✅ **Đáp án: playground**
-- 💡 Đoạn văn nói: "they run to the playground and play games." (Họ chạy ra sân chơi và chơi các trò chơi.)
 
 **Câu 5.** What do they learn in the afternoon geography class?
 - Lựa chọn: A. number problems | B. plant experiments | C. rivers and world capitals | D. how to borrow books
 - ✅ **Đáp án: rivers and world capitals**
-- 💡 Đoạn văn nói: "geography class to learn about rivers and world capitals." (Lớp học địa lý để tìm hiểu về các con sông và thủ đô trên thế giới.)
 
 **Câu 6.** Where do Sam and Ella go to at the end of the school day?
 - Lựa chọn: A. canteen | B. playground | C. library | D. laboratory
 - ✅ **Đáp án: library**
-- 💡 Đoạn văn nói: “they visit the library to study quietly.” (Họ đến thư viện để học tập trong yên tĩnh.)
 
 #### Bài 2. Đọc câu và chọn từ đúng nhất để điền vào chỗ trống. _(kết quả: 6/6)_
 
@@ -595,7 +572,6 @@ _(Đoạn văn: "A Day at Greenfield School" – xem Bài 1 ở trên.)_
 **Câu 1.** Write 2–3 sentences about your school day. Use at least 3 of these words: canteen, library, playground, study, break time, maths, science, geography, laboratory, boarding school.  
 Example: "I study maths in the morning. During break time, I go to the playground with my friends."
 - ✍️ Bài làm của bạn: in the morning i eat in the canteen on my boarding school. i love study maths and science subjects
-- 🎤 Điểm bạn đạt: 69/100
 - 💡 Bài mẫu:  
 1. "I eat lunch in the canteen. After that, I study science in the library."  
 2. "My school has a big playground. During break time, I play games there. I love maths class."  
@@ -770,7 +746,6 @@ Example: "I study maths in the morning. During break time, I go to the playgroun
 - Bao gồm ít nhất 2 trạng từ chỉ tần suất: always / usually / often / sometimes / never
 - Mô tả: những việc bạn làm vào buổi sáng, giờ giải lao và buổi chiều.
 - ✍️ Bài làm của bạn: In the morning, I often breakfast at canteen. After that, I go to the laboratory studying science subject. Sometime I read book at library. During breaking time, I play with my friends. In the Afternoon i have a maths class.
-- 🎤 Điểm bạn đạt: 70/100
 - 💡 Bài mẫu: At break time, I go to the canteen with my friends to have a snack. I always keep my notebook and textbooks in my backpack. In the afternoon, I study quietly in the classroom.
 
 ### Vocab in Action – Từ nền tảng
@@ -933,7 +908,6 @@ Các phương án: homework | lesson | exam | desk | pencil | pen | notebook
 
 **Câu 1.** Alex started secondary school this term.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “Alex has just started secondary school this term.”
 
 **Câu 2.** The technology workshop focused on coding apps for phones.
 - ✅ **Đáp án: False** — _(bạn chọn: Not Given)_
@@ -941,7 +915,6 @@ Các phương án: homework | lesson | exam | desk | pencil | pen | notebook
 
 **Câu 3.** Alex's teacher recommended an e-book about programming.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “The teacher recommended downloading an e-book about programming to help with the project.”
 
 **Câu 4.** Alex read the e-book in the school library.
 - ✅ **Đáp án: Not Given**
@@ -988,7 +961,6 @@ Các phương án: homework | lesson | exam | desk | pencil | pen | notebook
 
 **Câu 1.** Viết 1 đoạn văn về vai trò của công nghệ.
 - ✍️ Bài làm của bạn: I think every person allway need an e-book in learning parth. I usually dowload e-book on the internet. Also sometime join to workshop in the secondary school.
-- 🎤 Điểm bạn đạt: 52/100
 
 ---
 
@@ -1127,7 +1099,6 @@ Leo usually gets up at 6:30 a.m. He always has breakfast with his family. After 
 **Câu 1.** What does Mia usually do first when she arrives at school?
 - Lựa chọn: A. She goes to the library. | B. She meets friends at the playground. | C. She goes to the canteen. | D. She plays football.
 - ✅ **Đáp án: She goes to the library.**
-- 💡 "Mia usually goes to the library first because she loves reading."
 
 **Câu 2.** How often does Ben miss his maths class?
 - Lựa chọn: A. always | B. sometimes | C. rarely | D. never
@@ -1137,22 +1108,18 @@ Leo usually gets up at 6:30 a.m. He always has breakfast with his family. After 
 **Câu 3.** When does Mia study science?
 - Lựa chọn: A. On Monday only | B. On Wednesday only | C. On Monday and Wednesday | D. Every day
 - ✅ **Đáp án: On Monday and Wednesday**
-- 💡 "Mia always studies science on Monday and Wednesday."
 
 **Câu 4.** What does Ben often do for his classmates?
 - Lựa chọn: A. He plays football with them. | B. He helps them with difficult exercises. | C. He brings them lunch. | D. He reads books to them.
 - ✅ **Đáp án: He helps them with difficult exercises.**
-- 💡 "He often helps his classmates with difficult exercises."
 
 **Câu 5.** Where does Mia usually do her homework?
 - Lựa chọn: A. at home | B. at the playground | C. at the canteen | D. at the library
 - ✅ **Đáp án: at the library**
-- 💡 "Mia usually does her homework at the library."
 
 **Câu 6.** Who does Ben sometimes play football with?
 - Lựa chọn: A. Mia | B. Leo | C. Alex | D. Ella
 - ✅ **Đáp án: Alex**
-- 💡 "He sometimes plays football with Alex at the playground."
 
 #### Bài 2. Đọc đoạn văn và chọn từ đúng cho mỗi chỗ trống. _(kết quả: 5/5)_
 
@@ -1172,7 +1139,6 @@ Leo usually gets up at 6:30 a.m. He always has breakfast with his family. After 
 
 **Câu 1.** Mia and Ben always arrive at school before 8 a.m.
 - ✅ **Đáp án: True**
-- 💡 "Mia and Ben always arrive at school before 8 a.m."
 
 **Câu 2.** Ben usually goes to the library first.
 - ✅ **Đáp án: False** — _(bạn chọn: True)_
@@ -1263,7 +1229,6 @@ Lưu ý: điền không quá 4 từ cho mỗi chỗ trống; đáp án phải l�
 **Câu 1.** Write 3-4 sentences about your study habits at school. Use Present Simple tense and at least 3 different adverbs of frequency.  
 Example: "I always bring my books to class. I usually study in the library after school. I sometimes ask my teacher questions."
 - ✍️ Bài làm của bạn: I allways eat breakfast in the canteen. After that, I often play footbal with my friends. I sometime read books before go home.
-- 🎤 Điểm bạn đạt: 67/100
 - 💡 Bài mẫu: I always arrive at school before 8 a.m. I usually study English and maths in the morning. I sometimes read books in the library at lunch time. I never forget my homework.
 
 ### Viết & Nói tự do
@@ -1312,7 +1277,6 @@ Example: "I always bring my books to class. I usually study in the library after
 
 **Câu 2.** Sam often reads in the library before class.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “After breakfast, Sam often goes to the library to read before class.”
 
 **Câu 3.** Sam wants to be an English teacher.
 - ✅ **Đáp án: Not Given**
@@ -1320,7 +1284,6 @@ Example: "I always bring my books to class. I usually study in the library after
 
 **Câu 4.** Sam sometimes plays basketball after school.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “Sam sometimes plays basketball after school.”
 
 **Câu 5.** Sam usually stays out late after school.
 - ✅ **Đáp án: False**
@@ -1415,14 +1378,12 @@ Example: "I always bring my books to class. I usually study in the library after
 **Câu 1.** Write 4-5 sentences about your daily school routine. Use Present Simple tense with at least 4 different adverbs of frequency. Include both affirmative and negative sentences.  
 Example: "I always arrive at school before 8 a.m. I usually study English in the morning. I sometimes eat lunch at the canteen, but I never eat there on Friday. I often do my homework at the library after school."
 - ✍️ Bài làm của bạn: I usually get up at 6 a.m. I does not usually eat breakfast in the canteen because I bring it from home. After that, I often go to the library reading books. I never forget check my backpack before go home.
-- 🎤 Điểm bạn đạt: 70/100
 - 💡 Bài mẫu: I always wake up at 6:30 a.m. on school days. I usually have breakfast with my family before I go to school. I often study maths and science in the morning. I sometimes eat lunch at the canteen, but I rarely stay late after school. I never forget to bring my backpack home.
 
 #### Bài 8. Nói 3-4 câu về thói quen học tập của một người bạn (he/she + Hiện tại đơn + ít nhất 1 trạng từ tần suất). _(kết quả: 1/1)_
 
 **Câu 1.** Speak about a friend's school routine. Say 3-4 sentences using “he” or “she” with Present Simple and at least 1 adverb of frequency.  
 Example: "My friend Ella always goes to school early. She usually studies at the library. She never forgets her homework."
-- 🎤 Điểm bạn đạt: 58/100
 - 💡 Bài mẫu: My friend Ben always arrives at school on time. He usually plays football at break time. He often helps his classmates with maths. He never forgets his homework.
 
 ---
@@ -1510,25 +1471,25 @@ Example: "My friend Ella always goes to school early. She usually studies at the
 
 #### Bài 1. Đọc to từ sau. Hệ thống sẽ chấm điểm phát âm âm /ʊ/ hoặc /uː/ của bạn. _(kết quả: 0/6)_
 
-| Từ | Điểm bạn đạt | Lưu ý |
-|---|---|---|
-| BOOK /bʊk/ | 21/100 | Môi hơi tròn, âm ngắn gọn, không kéo dài. Giống "ư" nhẹ trong tiếng Việt. |
-| ROOM /ruːm/ | 55/100 | Kéo dài âm, môi tròn chụm lại. Giống "u" dài trong tiếng Việt. |
-| COOK /kʊk/ | 74/100 | Âm /ʊ/ ngắn, không kéo dài. |
-| POOL /puːl/ | 40/100 | Kéo dài âm /uː/, môi tròn. |
-| GOOD /ɡʊd/ | 33/100 | Âm ngắn, nhẹ nhàng. |
-| FOOD /fuːd/ | 44/100 | Kéo dài âm, so sánh với GOOD /ɡʊd/ — ngắn vs dài. |
+| Từ | Lưu ý |
+|---|---|
+| BOOK /bʊk/ | Môi hơi tròn, âm ngắn gọn, không kéo dài. Giống "ư" nhẹ trong tiếng Việt. |
+| ROOM /ruːm/ | Kéo dài âm, môi tròn chụm lại. Giống "u" dài trong tiếng Việt. |
+| COOK /kʊk/ | Âm /ʊ/ ngắn, không kéo dài. |
+| POOL /puːl/ | Kéo dài âm /uː/, môi tròn. |
+| GOOD /ɡʊd/ | Âm ngắn, nhẹ nhàng. |
+| FOOD /fuːd/ | Kéo dài âm, so sánh với GOOD /ɡʊd/ — ngắn vs dài. |
 
 #### Bài 2. Đọc các từ sau (đọc to các chữ được viết hoa). _(kết quả: 5/6)_
 
-| Từ | Điểm bạn đạt | Lưu ý |
-|---|---|---|
-| BATHroom /ˈbɑːθruːm/ | 100/100 | Trọng âm âm tiết đầu: BATH-room. Âm /uː/ ở cuối. |
-| BEDroom /ˈbedruːm/ | 100/100 | Trọng âm âm tiết đầu: BED-room. Âm /uː/ ở cuối. |
-| BOOKshelf /ˈbʊkʃelf/ | 0/100 | Trọng âm âm tiết đầu: BOOK-shelf. Âm /ʊ/ ở đầu. |
-| LIVing room /ˈlɪvɪŋ ruːm/ | 100/100 | Trọng âm rơi vào LIV-. Âm /uː/ ở cuối. |
-| COOKie /ˈkʊk.i/ | 100/100 | Trọng âm rơi vào COOK-. Âm /ʊ/ ở đầu. |
-| carTOON /kɑːˈtuːn/ | 100/100 | Trọng âm rơi vào -TOON. Âm /uː/ ở cuối. |
+| Từ | Lưu ý |
+|---|---|
+| BATHroom /ˈbɑːθruːm/ | Trọng âm âm tiết đầu: BATH-room. Âm /uː/ ở cuối. |
+| BEDroom /ˈbedruːm/ | Trọng âm âm tiết đầu: BED-room. Âm /uː/ ở cuối. |
+| BOOKshelf /ˈbʊkʃelf/ | Trọng âm âm tiết đầu: BOOK-shelf. Âm /ʊ/ ở đầu. |
+| LIVing room /ˈlɪvɪŋ ruːm/ | Trọng âm rơi vào LIV-. Âm /uː/ ở cuối. |
+| COOKie /ˈkʊk.i/ | Trọng âm rơi vào COOK-. Âm /ʊ/ ở đầu. |
+| carTOON /kɑːˈtuːn/ | Trọng âm rơi vào -TOON. Âm /uː/ ở cuối. |
 
 #### Bài 3. Nghe câu và chọn các từ được nhấn mạnh nhất. _(kết quả: 4/5)_
 
@@ -1733,27 +1694,22 @@ Example: "My friend Ella always goes to school early. She usually studies at the
 **Câu 1.** Where does Ella brush her teeth in the morning?
 - Lựa chọn: A. living room | B. balcony | C. bathroom | D. bookshelf
 - ✅ **Đáp án: bathroom**
-- 💡 "Ella goes to the bathroom to brush her teeth."
 
 **Câu 2.** What does Leo eat for breakfast?
 - Lựa chọn: A. soup in a bowl | B. cereal in a bowl | C. rice in a bowl | D. salad in a bowl
 - ✅ **Đáp án: cereal in a bowl**
-- 💡 "Leo always has cereal in a big bowl."
 
 **Câu 3.** What does Leo do on the balcony?
 - Lựa chọn: A. reads books | B. watches movies | C. waters the flowers | D. eats breakfast
 - ✅ **Đáp án: waters the flowers**
-- 💡 "Leo waters the flowers on the balcony."
 
 **Câu 4.** Where does Leo like to read?
 - Lựa chọn: A. on the sofa | B. on the armchair | C. on the balcony | D. on the bookshelf
 - ✅ **Đáp án: on the armchair**
-- 💡 "Leo likes to read on the armchair."
 
 **Câu 5.** What does their mother close in the evening?
 - Lựa chọn: A. the door | B. the window | C. the curtain | D. the bookshelf
 - ✅ **Đáp án: the curtain**
-- 💡 "she closes the curtain."
 
 #### Bài 2. Đọc câu và chọn từ đúng nhất để điền vào chỗ trống. _(kết quả: 6/6)_
 
@@ -1854,7 +1810,6 @@ Example: "My friend Ella always goes to school early. She usually studies at the
 #### Bài 6. Describe your own home using the given vocabulary. _(kết quả: 1/1)_
 
 **Câu 1.** Describe your own home. Tell me: What is in your home? Use at least 2 of these words: bathroom, living room, sofa, bookshelf, bowl, curtain, sink, pillow.
-- 🎤 Điểm bạn đạt: 52/100
 - 💡 Bài mẫu:  
 1. "I have a big sofa in my living room. There is a bookshelf next to the armchair."  
 2. "My bathroom has a white sink. I close the curtain at night."  
@@ -1873,27 +1828,22 @@ Example: "My friend Ella always goes to school early. She usually studies at the
 **Câu 1.** Where is the balcony in Mia's house?
 - Lựa chọn: A. On the first floor | B. On the second floor | C. In the garden | D. In the kitchen
 - ✅ **Đáp án: On the second floor**
-- 💡 Thông tin: “Mia and her family live in a big house with a balcony on the second floor.”
 
 **Câu 2.** What is next to the curtain in the living room?
 - Lựa chọn: A. A television | B. A table | C. A bookshelf | D. A fridge
 - ✅ **Đáp án: A bookshelf**
-- 💡 Thông tin: “Mia's mum keeps a bookshelf full of stories next to the curtain.”
 
 **Câu 3.** Where do the children wash their hands?
 - Lựa chọn: A. At the sink in the bathroom | B. In the kitchen | C. In the living room | D. On the balcony
 - ✅ **Đáp án: At the sink in the bathroom**
-- 💡 Thông tin: “In the bathroom, there is a white sink where the children wash their hands before meals.”
 
 **Câu 4.** What does Ben make every morning?
 - Lựa chọn: A. Sandwiches | B. Toast | C. Bowls of cereal | D. Pancakes
 - ✅ **Đáp án: Bowls of cereal**
-- 💡 Thông tin: “Every morning, Ben fills breakfast bowls with cereal for his sister.”
 
 **Câu 5.** What does Mia do at night before sleeping?
 - Lựa chọn: A. She reads a book | B. She watches television | C. She looks at the stars from the balcony | D. She plays games
 - ✅ **Đáp án: She looks at the stars from the balcony**
-- 💡 Thông tin: “At night, Mia puts her head on her favourite pillow and looks at the stars from the balcony.”
 
 #### Bài 2. Đọc đoạn văn. Chọn True, False hoặc Not Given cho mỗi câu. _(kết quả: 6/6)_
 
@@ -1905,11 +1855,9 @@ _(Lưu ý: ở bài này câu cuối đoạn văn được sửa thành “At ni
 
 **Câu 2.** The living room has a sofa and an armchair.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “the living room has a soft sofa and a comfortable armchair near the window.”
 
 **Câu 3.** The bookshelf is full of stories.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “Mia's mum keeps a bookshelf full of stories next to the curtain.”
 
 **Câu 4.** The bathroom sink is brown.
 - ✅ **Đáp án: False**
@@ -1917,7 +1865,6 @@ _(Lưu ý: ở bài này câu cuối đoạn văn được sửa thành “At ni
 
 **Câu 5.** The kitchen has a microwave on the table.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “The kitchen has a new fridge and a small microwave on the table.”
 
 **Câu 6.** Mia's bedroom is on the first floor.
 - ✅ **Đáp án: Not Given**
@@ -1972,7 +1919,6 @@ _(Lưu ý: ở bài này câu cuối đoạn văn được sửa thành “At ni
 
 **Câu 1.** Viết 2–3 câu mô tả phòng tắm trong nhà em.
 - ✍️ Bài làm của bạn: There is a white sink in my bathroom, where my blood your teeth and wash my face. I usually take a shower before I go to school in my bathroom.
-- 🎤 Điểm bạn đạt: 63/100
 - 💡 Bài mẫu: My bathroom has a white sink next to the shower. There is a small window with a blue curtain. I wash my hands at the sink every morning.
 
 #### Bài 7. Đọc tình huống và chọn câu trả lời phù hợp nhất. _(kết quả: 4/5)_
@@ -2033,7 +1979,6 @@ _(Lưu ý: ở bài này câu cuối đoạn văn được sửa thành “At ni
 
 **Câu 1.** Write a short paragraph (4–5 sentences) describing your living room. Use at least 5 vocabulary words from the lesson. Think about: What furniture is there? What do you do in the living room? What is your favourite thing in the room?
 - ✍️ Bài làm của bạn: There is a comfortable sofa in my living room . I usually watch TV with my friends on the sofa. They are two armchair and four Bowie. My favorite item is table. I often eat breakfast on this table.
-- 🎤 Điểm bạn đạt: 62/100
 
 ### Vocab in Action – Từ nền tảng
 
@@ -2244,8 +2189,6 @@ Các phương án: bedroom | kitchen | fridge | shower | table | television
 **Câu 1.** Write a paragraph (5–6 sentences) describing your dream home. Use at least 5 of these vocabulary words: wardrobe, carpet, comfortable, building, dirty, empty, inside, outside, cover, build.  
 Think about: What rooms does your dream home have? What is inside and outside? How does it feel?
 - ✍️ Bài làm của bạn: I want to have a new building last year. There is a wardrobe in the bedroom and carpet not dirty on floor. I want to have a comfortable sofa inside the living room. I want a small self inside living room. there is a garden outside the window on second floor.
-- 🎤 Điểm bạn đạt: 63/100
-- 💡 Tiêu chí chấm: (1) Dùng ít nhất 5 từ vựng: wardrobe, carpet, comfortable, building, dirty, empty, inside, outside, cover, build. (2) Ngữ pháp: There is/are, tính từ trước danh từ, giới từ vị trí. (3) Lỗi cần kiểm tra: chính tả từ mục tiêu, cấu trúc câu, hòa hợp chủ–vị. (4) Đạt 70% = dùng đúng ≥ 5 từ trong câu hoàn chỉnh với ngữ cảnh phù hợp.
 
 ---
 
@@ -2386,32 +2329,26 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 **Câu 1.** Where is Mia's bedroom?
 - Lựa chọn: A. It is next to the kitchen. | B. It is next to the bathroom. | C. It is behind the living room. | D. It is near the garden.
 - ✅ **Đáp án: It is next to the bathroom.**
-- 💡 "Mia's bedroom is next to the bathroom."
 
 **Câu 2.** What is between Mia's bed and the wardrobe?
 - Lựa chọn: A. The lamp | B. The television | C. The bookshelf | D. The carpet
 - ✅ **Đáp án: The bookshelf**
-- 💡 "her bookshelf is between the bed and the wardrobe."
 
 **Câu 3.** Where is Ben's fridge?
 - Lựa chọn: A. It is on the wall. | B. It is near the window. | C. It is under the table. | D. It is between the sink and the microwave.
 - ✅ **Đáp án: It is between the sink and the microwave.**
-- 💡 "His fridge is between the sink and the microwave."
 
 **Câu 4.** Where is Ben's television?
 - Lựa chọn: A. It is on the table. | B. It is on the wall in the living room. | C. It is next to the bookshelf. | D. It is behind the sofa.
 - ✅ **Đáp án: It is on the wall in the living room.**
-- 💡 "Ben's television is on the wall in the living room."
 
 **Câu 5.** Where is Ben's garden?
 - Lựa chọn: A. It is in front of the apartment. | B. It is behind the building. | C. It is next to the bedroom. | D. It is near the kitchen.
 - ✅ **Đáp án: It is behind the building.**
-- 💡 "Ben's small garden is behind the building."
 
 **Câu 6.** What is under the sofa in Ben's apartment?
 - Lựa chọn: A. A pillow | B. A book | C. A carpet | D. A lamp
 - ✅ **Đáp án: A carpet**
-- 💡 "There is a soft carpet under the sofa."
 
 #### Bài 2. Đọc đoạn văn về căn hộ của Ella và chọn từ đúng để hoàn thành câu. _(kết quả: 5/5)_
 
@@ -2427,7 +2364,6 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 
 **Câu 2.** Mia's bookshelf is between the bed and the wardrobe.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “her bookshelf is between the bed and the wardrobe.”
 
 **Câu 3.** Ben's family lives in the same building as Mia's family.
 - ✅ **Đáp án: True** — _(bạn chọn: False)_
@@ -2443,7 +2379,6 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 
 **Câu 6.** Both families are happy with their new homes.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “Both families are very happy with their beautiful new homes.”
 
 #### Bài 4. Sắp xếp từ thành câu hoàn chỉnh. _(kết quả: 5/6)_
 
@@ -2484,8 +2419,6 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 3. Where is Ben's fridge? → Ben's fridge is ✅ **between the sink and the microwave**.
 4. Where is the carpet in Ben's living room? → The carpet is ✅ **under the sofa**.
 5. Whose kitchen is bigger — Mia's or Ben's? → ✅ **Ben's** kitchen is bigger.
-
-💡 Thông tin lần lượt: "Her bed is near the window." / "Mia's favorite pillow is always on the bed." / "His fridge is between the sink and the microwave." / "There is a soft carpet under the sofa." / "Ben's kitchen is much bigger than Mia's kitchen."
 
 #### Bài 6. Đọc về căn hộ của Alex và chọn từ đúng để hoàn thành câu. _(kết quả: 5/5)_
 
@@ -2551,8 +2484,6 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 
 **Câu 1.** Viết 3-4 câu miêu tả phòng ngủ. Cấu trúc: [Sở hữu cách] + đồ vật + is/are + giới từ + nơi chốn.
 - ✍️ Bài làm của bạn: My Bed is next window. The lamp between the table and window. The carpet is under the table. There is a curtain near the window.
-- 🎤 Điểm bạn đạt: 59/100
-- 📝 Nhận xét của AI: Đã dùng nhiều giới từ khác nhau (between, under, near) nhưng chưa có sở hữu cách rõ ràng (vd: "my sister's bed"); viết thường "My bed".
 - 💡 Bài mẫu: My bed is near the window. My sister's lamp is on the desk. My bookshelf is between the bed and the wardrobe. My bag is under the chair.
 
 ### Viết & Nói tự do
@@ -2598,7 +2529,6 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 
 **Câu 2.** Leo's kitchen is between the bathroom and the living room.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “His kitchen is between the bathroom and the living room.”
 
 **Câu 3.** Leo's television is on the wall in the living room.
 - ✅ **Đáp án: Not Given**
@@ -2612,7 +2542,6 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 
 **Câu 5.** Ella's sister's room is near the bathroom.
 - ✅ **Đáp án: True**
-- 💡 Thông tin: “Her sister's room is near the bathroom.”
 
 **Câu 6.** Ella's balcony has flowers on it.
 - ✅ **Đáp án: Not Given**
@@ -2717,15 +2646,11 @@ Think about: What rooms does your dream home have? What is inside and outside? H
 
 **Câu 1.** Write 4-5 sentences describing your living room or kitchen. Use possessive case and at least 4 different prepositions of place.
 - ✍️ Bài làm của bạn: There is a kitchen in my apartment between the living room and bathroom . There is a fridge behind the door next to the window. The carpet under the table and armchair in front of it.
-- 🎤 Điểm bạn đạt: 61/100
-- 📝 Nhận xét của AI: Đã dùng hơn 4 giới từ chỉ nơi chốn, nhưng mới có 3 câu (cần 4-5 câu) và chưa dùng sở hữu cách. Nên thêm 1 câu và đổi "the living room" thành "my apartment's living room".
 
 #### Bài 8. Nói 3-4 câu miêu tả phòng ngủ của bạn hoặc của một người bạn (sở hữu cách + ít nhất 4 giới từ chỉ nơi chốn khác nhau). _(kết quả: 1/1)_
 
 **Câu 1.** Nói 3-4 câu miêu tả phòng ngủ. Dùng sở hữu cách + ít nhất 4 giới từ khác nhau (in, on, under, next to, near, between, behind, in front of). Chú ý phát âm rõ giới từ và dấu sở hữu cách.
 - 🗣️ Bản ghi câu trả lời: The bedroom is on the second floor near the living room. In my room, there is a bed next to the window, which has a cochin there is a table in front of it, and is under table.
-- 🎤 Điểm bạn đạt: 52/100
-- 📝 Nhận xét: Tốc độ nói 42 từ/phút – nên tăng lên 100-150 từ/phút để nói lưu loát, tự nhiên hơn.
 
 ---
 
@@ -2864,27 +2789,11 @@ Chú ý sự khác biệt giữa /e/ (như "bed") và /æ/ (như "bad").
 
 #### Bài 3. Nghe từ mẫu, sau đó thu âm bạn nói từ đó (AI chấm phát âm). _(kết quả: 6/8)_
 
-| Từ | Điểm bạn đạt | Kết quả |
-|---|---|---|
-| pen /pen/ | 91/100 | Đạt |
-| pan /pæn/ | 92/100 | Đạt |
-| bed /bed/ | 90/100 | Đạt |
-| bad /bæd/ | 74/100 | Chưa đạt |
-| pet /pet/ | 90/100 | Đạt |
-| pat /pæt/ | 68/100 | Chưa đạt |
-| men /men/ | 92/100 | Đạt |
-| man /mæn/ | 97/100 | Đạt |
+Các từ luyện đọc: pen /pen/ · pan /pæn/ · bed /bed/ · bad /bæd/ · pet /pet/ · pat /pæt/ · men /men/ · man /mæn/
 
 #### Bài 4. Nghe từ và chú ý âm tiết được nhấn (in hoa), sau đó thu âm đọc từ với đúng trọng âm. _(kết quả: 5/6)_
 
-| Từ | Điểm bạn đạt | Kết quả |
-|---|---|---|
-| FRIENDly | 100/100 | Đạt |
-| ACTive | 100/100 | Đạt |
-| CLEVer | 100/100 | Đạt |
-| GENerous | 100/100 | Đạt |
-| creATive | 0/100 | Chưa đạt |
-| HELPful | 100/100 | Đạt |
+Các từ luyện đọc: FRIENDly · ACTive · CLEVer · GENerous · creATive · HELPful
 
 💡 Trọng âm rơi vào âm tiết viết hoa: FRIEND-ly, AC-tive, CLEV-er, GEN-er-ous, cre-A-tive, HELP-ful.
 
