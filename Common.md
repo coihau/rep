@@ -1,0 +1,66 @@
+# PREP VSTEP A2 – Tổng hợp (Buổi 1–7)
+
+_Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
+
+Mỗi buổi học nằm trong một file riêng. File này là mục lục và tổng hợp kết quả của tất cả các buổi.
+
+**Ký hiệu trong các file:** ✅ đáp án đúng · _(bạn chọn: …)_ lựa chọn của bạn ở câu làm sai · 💡 giải thích · ✍️ bài viết của bạn · 🗣️ bản ghi bài nói · 🎤 điểm AI chấm · 📝 nhận xét của AI
+
+## Danh sách buổi học
+
+| Buổi | Kỹ năng | Chủ đề | Số bài | Kết quả |
+|---|---|---|---|---|
+| [Buổi 1](<Buổi 01 - Phát âm - IPA awareness.md>) | Cách phát âm | IPA awareness + /ɪ/ vs /iː/ | 9 | 43/57 |
+| [Buổi 2](<Buổi 02 - Từ vựng - School life.md>) | Từ vựng | School life | 28 | 122/147 |
+| [Buổi 3](<Buổi 03 - Ngữ pháp - Present Simple.md>) | Ngữ pháp | Present Simple + adverbs of frequency | 20 | 79/92 |
+| [Buổi 4](<Buổi 04 - Phát âm - u ngắn và u dài.md>) | Cách phát âm | /ʊ/ vs /uː/ | 8 | 29/44 |
+| [Buổi 5](<Buổi 05 - Từ vựng - Home and rooms.md>) | Từ vựng | Home and rooms | 31 | 148/158 |
+| [Buổi 6](<Buổi 06 - Ngữ pháp - Possessive case.md>) | Ngữ pháp | Possessive case + prepositions of place | 22 | 99/107 |
+| [Buổi 7](<Buổi 07 - Phát âm - e và ae.md>) | Cách phát âm | /e/ vs /æ/ | 7 | 42/47 |
+
+_Kết quả = tổng số câu đúng / tổng số câu của các bài trong buổi (bài viết, bài nói AI chấm tính 1/1)._
+
+## Kết quả từng bài
+
+### [Buổi 1 – Cách phát âm: IPA awareness + /ɪ/ vs /iː/](<Buổi 01 - Phát âm - IPA awareness.md>)
+
+- **Luyện nghe – Phân biệt âm:** Bài 1: 7/8 · Bài 2: 8/8 · Bài 3: 8/8
+- **Luyện nói – AI chấm:** Bài 1: 0/6 · Bài 2: 6/6 · Bài 3: 5/6 · Bài 4: 2/5 · Bài 5: 2/5 · Bài 6: 5/5
+
+### [Buổi 2 – Từ vựng: School life](<Buổi 02 - Từ vựng - School life.md>)
+
+- **Flashcard – Ghi nhớ từ:** Bài 1: 2/2 · Bài 2: 8/8 · Bài 3: 6/7 · Bài 4: 4/4
+- **Luyện nhận diện từ:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 5/5 · Bài 4: 4/6 · Bài 5: 10/10 · Bài 6: 2/3 · Bài 7: 1/1
+- **Đọc hiểu & Viết ngắn:** Bài 1: 5/5 · Bài 2: 4/6 · Bài 3: 5/5 · Bài 4: 2/5 · Bài 5: 5/6 · Bài 6: 4/6 · Bài 7: 1/1
+- **Vocab in Action – Từ nền tảng:** Bài 1: 7/7 · Bài 2: 6/7 · Bài 3: 5/7 · Bài 4: 5/6 · Bài 5: 5/5
+- **Vocab Challenge – Từ mở rộng:** Bài 1: 4/5 · Bài 2: 3/5 · Bài 3: 5/7 · Bài 4: 1/5 · Bài 5: 1/1
+
+### [Buổi 3 – Ngữ pháp: Present Simple + adverbs of frequency](<Buổi 03 - Ngữ pháp - Present Simple.md>)
+
+- **Luyện nhận dạng cấu trúc:** Bài 1: 5/6 · Bài 2: 5/5 · Bài 3: 5/5 · Bài 4: 6/6 · Bài 5: 5/5
+- **Luyện có kiểm soát:** Bài 1: 5/6 · Bài 2: 5/5 · Bài 3: 3/6 · Bài 4: 4/5 · Bài 5: 4/5 · Bài 6: 3/5 · Bài 7: 1/1
+- **Viết & Nói tự do:** Bài 1: 6/6 · Bài 2: 5/5 · Bài 3: 4/5 · Bài 4: 3/5 · Bài 5: 5/5 · Bài 6: 3/4 · Bài 7: 1/1 · Bài 8: 1/1
+
+### [Buổi 4 – Cách phát âm: /ʊ/ vs /uː/](<Buổi 04 - Phát âm - u ngắn và u dài.md>)
+
+- **Luyện nghe – Phân biệt âm:** Bài 1: 4/6 · Bài 2: 3/6 · Bài 3: 5/6
+- **Luyện nói – AI chấm:** Bài 1: 0/6 · Bài 2: 5/6 · Bài 3: 4/5 · Bài 4: 3/3 · Bài 5: 5/6
+
+### [Buổi 5 – Từ vựng: Home and rooms](<Buổi 05 - Từ vựng - Home and rooms.md>)
+
+- **Flashcard – Ghi nhớ từ:** Bài 1: 1/1 · Bài 2: 8/8 · Bài 3: 7/7 · Bài 4: 8/8
+- **Luyện nhận diện từ:** Bài 1: 5/5 · Bài 2: 6/6 · Bài 3: 4/6 · Bài 4: 10/10 · Bài 5: 3/3 · Bài 6: 1/1
+- **Đọc hiểu & Viết ngắn:** Bài 1: 5/5 · Bài 2: 6/6 · Bài 3: 5/5 · Bài 4: 5/5 · Bài 5: 5/5 · Bài 6: 1/1 · Bài 7: 4/5 · Bài 8: 4/5 · Bài 9: 1/1
+- **Vocab in Action – Từ nền tảng:** Bài 1: 7/7 · Bài 2: 7/7 · Bài 3: 6/6 · Bài 4: 6/6 · Bài 5: 5/5
+- **Vocab Challenge – Từ mở rộng:** Bài 1: 6/6 · Bài 2: 5/6 · Bài 3: 6/6 · Bài 4: 2/5 · Bài 5: 4/5 · Bài 6: 4/5 · Bài 7: 1/1
+
+### [Buổi 6 – Ngữ pháp: Possessive case + prepositions of place](<Buổi 06 - Ngữ pháp - Possessive case.md>)
+
+- **Luyện nhận dạng cấu trúc:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 6/6 · Bài 4: 6/6 · Bài 5: 5/5
+- **Luyện có kiểm soát:** Bài 1: 6/6 · Bài 2: 5/5 · Bài 3: 5/6 · Bài 4: 5/6 · Bài 5: 5/5 · Bài 6: 5/5 · Bài 7: 5/5 · Bài 8: 3/5 · Bài 9: 1/1
+- **Viết & Nói tự do:** Bài 1: 6/6 · Bài 2: 5/6 · Bài 3: 4/5 · Bài 4: 4/5 · Bài 5: 4/5 · Bài 6: 5/5 · Bài 7: 1/1 · Bài 8: 1/1
+
+### [Buổi 7 – Cách phát âm: /e/ vs /æ/](<Buổi 07 - Phát âm - e và ae.md>)
+
+- **Luyện nghe – Phân biệt âm:** Bài 1: 6/7 · Bài 2: 6/6 · Bài 3: 8/8
+- **Luyện nói – AI chấm:** Bài 1: 6/6 · Bài 2: 5/6 · Bài 3: 6/8 · Bài 4: 5/6
