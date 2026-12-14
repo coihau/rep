@@ -2,13 +2,13 @@
 
 > **Dành cho AI đọc trước khi hỗ trợ học viên.** File này tóm tắt điểm mạnh, điểm yếu và các lỗi lặp lại của học viên, rút ra từ kết quả thật trong các file buổi học. Khi giảng bài, ra bài tập hay chấm bài, hãy ưu tiên các mục ở phần "Điểm yếu" và "Ưu tiên luyện tập", và dùng đúng chủ đề, từ vựng đã học.
 >
-> **Cập nhật lần cuối:** 14/12/2026 · **Dữ liệu:** Buổi 1–7 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
+> **Cập nhật lần cuối:** 14/12/2026 · **Dữ liệu:** Buổi 1–8 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
 
 ## Tổng quan
 
 - **Chương trình:** PREP VSTEP A2, chặng Bản lề (app.prepedu.com). Học xen kẽ ba dạng buổi: Phát âm → Từ vựng → Ngữ pháp.
 - **Học viên:** người Việt, giải thích bằng tiếng Việt sẽ dễ hiểu hơn. Trình độ thực tế khoảng A2: hiểu tốt khi nhận diện và chọn đáp án, yếu hơn khi phải tự tạo câu (viết, nói, sắp xếp câu).
-- **Tổng kết quả:** 562/652 câu đúng (≈ 86%).
+- **Tổng kết quả:** 680/790 câu đúng (≈ 86%).
 
 | Buổi | Nội dung | Kết quả | Tỷ lệ |
 |---|---|---|---|
@@ -19,14 +19,16 @@
 | 5 | Từ vựng Home and rooms | 148/158 | 94% |
 | 6 | Ngữ pháp Possessive case + giới từ chỉ nơi chốn | 99/107 | 93% |
 | 7 | Phát âm /e/ vs /æ/ | 42/47 | 89% |
+| 8 | Từ vựng Friends and people | 118/138 | 86% |
 
-**Xu hướng:** tiến bộ đều. Từ vựng và ngữ pháp từ Buổi 5 trở đi đạt trên 90%. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7).
+**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm).
 
 ## Điểm mạnh
 
-- **Từ vựng theo chủ đề:** nhớ nghĩa, nối từ, điền từ theo ngữ cảnh gần như đúng hết. Đã nắm chắc từ vựng về trường học, phòng và đồ vật trong nhà.
+- **Từ vựng theo chủ đề:** nhớ nghĩa, nối từ, điền từ theo ngữ cảnh gần như đúng hết. Đã nắm chắc từ vựng về trường học, phòng và đồ vật trong nhà; Buổi 8 nối từ/định nghĩa về tính cách và ngoại hình đúng hết (friendly, generous, curly, blonde, cheek…).
 - **Ngữ pháp dạng trắc nghiệm:** chọn câu đúng/sai về sở hữu cách ('s), giới từ vị trí (in, on, under, next to, between, behind, in front of), thì hiện tại đơn.
-- **Đọc hiểu thông tin trực tiếp:** trả lời tốt khi đáp án nằm sẵn trong đoạn văn.
+- **Đọc hiểu thông tin trực tiếp:** trả lời tốt khi đáp án nằm sẵn trong đoạn văn, kể cả câu hỏi "Why…?" tìm lý do sau "because" (Buổi 8: 6/6, 6/6).
+- **Câu cảm thán What + a + adj + noun + S + V!** đã làm đúng một lần (What a lovely girl Mia is!), dù câu tương tự vẫn còn sai.
 - **Trọng âm từ hai âm tiết** phần lớn đạt 100 điểm (FRIENDly, ACTive, BATHroom…).
 
 ## Điểm yếu và lỗi lặp lại
@@ -44,21 +46,30 @@
 - **Tính từ sở hữu, tính từ đứng trước danh từ:** viết "subject favourite", "favourite his show", "Your are shoes" → đúng: **favourite subject**, **his favourite show**, **Your shoes are**.
 - **Mạo từ "the":** thừa ("the the microwave") hoặc thiếu ("in kitchen", "use school laboratory").
 - **Câu dài nhiều cụm giới từ:** đảo thứ tự các cụm; chưa biết nơi chốn thường đứng trước thời gian ("at the canteen during break time").
+- **Trạng từ tần suất với "to be"** (vẫn lặp lại ở Buổi 8, 2 câu): viết "Ben always is helpful", "The nurse always is patient" → đúng: **is always** (đứng sau to be, trước động từ thường).
+- **Thứ tự hai tính từ:** viết "brown curly hair" → đúng: **curly brown hair** (hình dạng/đặc điểm trước màu sắc).
+- **So sánh nhất:** viết "hard-working the most student" → đúng: **the most hard-working student**.
+- **Câu cảm thán:** viết "What Alex a polite boy is!" → đúng: **What a polite boy Alex is!**
+- **Hiện tại tiếp diễn + cụm danh từ:** viết "Ella is an attractive wearing dress" → đúng: **is wearing an attractive dress**.
 
 ### 3. Đọc hiểu True / False / Not Given
 - Nhầm **False** với **Not Given** theo cả hai chiều.
 - Chọn True/False khi bài không nói đến (Not Given).
 - Sai khi cần suy luận một bước: "ở căn hộ bên cạnh" nghĩa là cùng tòa nhà.
 - Đọc lướt nên nhầm giới từ đối nghĩa: behind / in front of.
+- Buổi 8 (vẫn lặp lại): chọn Not Given khi bài diễn đạt khác ("think his personality is great" = **like his personality** → True); chọn True cho "Alex wears dirty clothes" khi bài nói "clean clothes" (→ False).
 
-### 4. Viết tự do (điểm 52–70, phần lớn dưới mức 70)
-- **Chia động từ:** "I does not".
+### 4. Viết tự do (điểm 45–70, phần lớn dưới mức 70)
+- **Chia động từ:** "I does not"; Buổi 8: "he always share" → **shares**, "he had" (đang tả hiện tại) → **has**, "He has are blue eyes" → **He has blue eyes**.
 - **Mẫu động từ:** "forget check" → forget **to** check; "love study" → love **studying**; "before go" → before **going**; "join to workshop" → **join the** workshop.
-- **Câu thiếu động từ:** "The lamp between the table…", "The carpet under the table…".
+- **Câu thiếu động từ:** "The lamp between the table…", "The carpet under the table…"; vẫn lặp lại ở Buổi 8: "he never nervous his homework" → **he is never nervous about his homework**.
+- **Đại từ/tính từ sở hữu và mạo từ:** "share him snacks" → **his snacks**; "she is pretty and cute girl" → **a pretty and cute girl**; "a brown eyes" → **brown eyes**; "He is a pretty and cute" → **He is cute** (pretty thường dùng cho nữ); "my admire" → **the person I admire**.
 - **Dùng "They are" thay cho "There are":** "They are two armchair" → **There are two armchairs**.
 - **Chính tả:** allway(s), sometime(s), footbal(l), dowload (download), self (shelf), parth (path).
-- **Viết hoa:** "i", "My Bed".
-- **Thiếu yêu cầu đề bài:** viết ít câu hơn yêu cầu; không dùng cấu trúc trọng tâm của buổi (vd: chưa dùng sở hữu cách ở Buổi 6).
+- **Viết hoa:** "i", "My Bed"; vẫn lặp lại ở Buổi 8: câu bắt đầu bằng "he".
+- **Thiếu yêu cầu đề bài:** viết ít câu hơn yêu cầu; không dùng cấu trúc trọng tâm của buổi (vd: chưa dùng sở hữu cách ở Buổi 6). Vẫn lặp lại ở Buổi 8: chỉ 2 câu cho đề 5–6 câu, không tả ngoại hình (45 điểm, Chưa đạt).
+- **Lệch trọng tâm:** Buổi 8 tả bạn Nam rồi chuyển sang tả em gái của Nam ở hai câu cuối.
+- **Nhận xét AI chấm (Buổi 8):** checklist cả hai bài 0/4 – chưa dùng đủ khuôn S + be + adj, S + has + adj + noun, because + mệnh đề; AI gợi ý thêm câu tả ngoại hình cụ thể ("He is tall and has short black hair", "He has a kind face and a cheerful smile").
 
 ### 5. Nói tự do (điểm 52–58)
 - Tốc độ khoảng 42 từ/phút (mức tự nhiên 100–150).
@@ -71,7 +82,9 @@
 - xếp "sink" vào nhóm đồ nội thất (furniture)
 - cover / wardrobe
 - secondary school / playground
-- Dạng "chọn TẤT CẢ đáp án đúng": thường bỏ sót một đáp án.
+- Tính cách: helpful / generous; friendly / shy; patient / confident; hard-working / patient.
+- Ngoại hình: curly (xoăn) / blonde (màu tóc); điền đảo eye ↔ good-looking.
+- Dạng "chọn TẤT CẢ đáp án đúng": thường bỏ sót đáp án – vẫn lặp lại và nặng hơn ở Buổi 8 (2/6): cả 4 câu sai đều do chọn thiếu (creative, clever; lovely; "He is shy sometimes"; explaining questions).
 
 ## Nhật ký nhận xét theo buổi
 
@@ -116,26 +129,36 @@
 - Nhấn câu: chọn "sent" thay vì "message".
 - Trọng âm từ: creATive 0 điểm, các từ khác 100.
 
+### Buổi 8 – Từ vựng Friends and people · 118/138 (86%)
+- Nhớ nghĩa và nối từ tính cách/ngoại hình tốt; đọc hiểu trắc nghiệm và T/F/NG ở section Đọc hiểu đạt tối đa.
+- "Chọn tất cả" chỉ 2/6, đều do bỏ sót đáp án; nhầm helpful/generous, friendly/shy, curly/blonde, patient/confident/hard-working.
+- Sắp xếp câu sai 6 câu: "always is" (2 lần), "brown curly hair", "hard-working the most", "What Alex a polite boy is!", "is an attractive wearing dress".
+- T/F/NG (Vocab Challenge) 4/6: bỏ qua diễn đạt tương đương → Not Given; nhầm clean/dirty.
+- Viết 60 (Đạt) và 45 (Chưa đạt): AI nhận xét lệch trọng tâm (tả em gái), quá ít câu, thiếu chi tiết ngoại hình; lỗi "share him snacks", "He has are", "he never nervous", viết thường đầu câu.
+
 ## Đã khắc phục
 
 - _(Chưa có. Chuyển lỗi vào đây khi nó không còn xuất hiện trong 2 buổi liên tiếp có dạng bài tương ứng.)_
 
 ## Ưu tiên luyện tập
 
-1. **Cặp tối thiểu (minimal pairs):** ship/sheep, full/fool, pull/pool, bed/bad, pen/pan. Nghe, nhại theo, tự thu âm. Riêng /æ/: mở miệng rộng, hạ hàm.
+1. **Viết (đang yếu nhất, 45–63 điểm):** đếm đủ số câu đề yêu cầu trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
 2. **Khuôn câu cố định**, luyện bằng sắp xếp câu và tự đặt câu:
-   - S + does not + usually + V
-   - How often + does + S + V?
-   - There is/are + N + giới từ + the + N
-   - S's + N + is/are + giới từ + the + N
+   - S + is/are + always + adj · S + always + V(s)
+   - S + does not + usually + V · How often + does + S + V?
+   - There is/are + N + giới từ + the + N · S's + N + is/are + giới từ + the + N
+   - the most + adj + noun · What + a/an + adj + noun + S + V!
+   - tính từ: hình dạng/đặc điểm + màu sắc + danh từ (curly brown hair, round pink cheeks)
    - forget to V / love V-ing / before V-ing
-3. **True/False/Not Given theo hai bước:** "Bài có nói đến không?" (không → Not Given) → "Có ngược lại không?" (có → False, không → True).
-4. **Viết:** đủ số câu đề yêu cầu, dùng đúng cấu trúc của buổi, rồi tự soát bốn điểm: động từ, mạo từ, chính tả, chữ hoa.
-5. **Nói:** đọc to bài viết của chính mình 2–3 lần trước khi thu âm để tăng tốc độ và độ trôi chảy.
+3. **"Chọn tất cả":** xét từng phương án một, đánh dấu Đúng/Sai cho cả danh sách rồi mới nộp; không dừng khi đã tìm được 2–3 đáp án.
+4. **Cặp tối thiểu (minimal pairs):** ship/sheep, full/fool, pull/pool, bed/bad, pen/pan. Nghe, nhại theo, tự thu âm. Riêng /æ/: mở miệng rộng, hạ hàm.
+5. **True/False/Not Given theo hai bước:** "Bài có nói đến không, kể cả bằng từ khác?" (không → Not Given) → "Có ngược lại không?" (có → False, không → True).
+6. **Từ tính cách dễ nhầm:** helpful (giúp đỡ) / generous (cho, chia sẻ); patient (chờ đợi) / confident (tự tin) / hard-working (chăm chỉ).
+7. **Nói:** đọc to bài viết của chính mình 2–3 lần trước khi thu âm để tăng tốc độ và độ trôi chảy.
 
 ## Hướng dẫn cho AI khi hỗ trợ
 
-- Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh đơn giản ở mức A2, dùng tên nhân vật và chủ đề quen thuộc (Mia, Ben, Leo, Ella, Sam, Alex; trường học, nhà cửa).
+- Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh đơn giản ở mức A2, dùng tên nhân vật và chủ đề quen thuộc (Mia, Ben, Leo, Ella, Sam, Alex; trường học, nhà cửa, bạn bè và con người).
 - Khi ra bài, trộn các lỗi lặp lại ở trên vào bài mới; ưu tiên dạng sắp xếp câu, True/False/Not Given và viết 3–5 câu.
 - Khi chấm bài viết hoặc bài nói, chỉ rõ từng lỗi theo các nhóm ở phần "Điểm yếu" và đưa câu sửa hoàn chỉnh.
 - Sau mỗi buổi học mới, cập nhật file này: bảng kết quả, xu hướng, lỗi mới; xoá lỗi đã khắc phục ổn định qua 2 buổi liên tiếp.

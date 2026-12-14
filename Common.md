@@ -1,4 +1,4 @@
-# PREP VSTEP A2 – Tổng hợp (Buổi 1–7)
+# PREP VSTEP A2 – Tổng hợp (Buổi 1–8)
 
 _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
 
@@ -21,6 +21,7 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 | [Buổi 5](<Buổi 05 - Từ vựng - Home and rooms.md>) | Từ vựng | Home and rooms | 31 | 148/158 |
 | [Buổi 6](<Buổi 06 - Ngữ pháp - Possessive case.md>) | Ngữ pháp | Possessive case + prepositions of place | 22 | 99/107 |
 | [Buổi 7](<Buổi 07 - Phát âm - e và ae.md>) | Cách phát âm | /e/ vs /æ/ | 7 | 42/47 |
+| [Buổi 8](<Buổi 08 - Từ vựng - Friends and people.md>) | Từ vựng | Friends and people | 28 | 118/138 |
 
 _Kết quả = tổng số câu đúng / tổng số câu của các bài trong buổi (bài viết, bài nói AI chấm tính 1/1)._
 
@@ -68,3 +69,11 @@ _Kết quả = tổng số câu đúng / tổng số câu của các bài trong 
 
 - **Luyện nghe – Phân biệt âm:** Bài 1: 6/7 · Bài 2: 6/6 · Bài 3: 8/8
 - **Luyện nói – AI chấm:** Bài 1: 6/6 · Bài 2: 5/6 · Bài 3: 6/8 · Bài 4: 5/6
+
+### [Buổi 8 – Từ vựng: Friends and people](<Buổi 08 - Từ vựng - Friends and people.md>)
+
+- **Flashcard – Ghi nhớ từ:** Bài 1: 1/1 · Bài 2: 5/6 · Bài 3: 4/5 · Bài 4: 6/6
+- **Luyện nhận diện từ:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 2/6 · Bài 4: 5/5 · Bài 5: 3/3
+- **Đọc hiểu & Viết ngắn:** Bài 1: 4/5 · Bài 2: 6/6 · Bài 3: 5/5 · Bài 4: 4/6 · Bài 5: 5/5 · Bài 6: 5/6 · Bài 7: 5/5 · Bài 8: 1/1 · Bài 9: 1/1
+- **Vocab in Action – Từ nền tảng:** Bài 1: 4/6 · Bài 2: 6/6 · Bài 3: 6/6
+- **Vocab Challenge – Từ mở rộng:** Bài 1: 5/6 · Bài 2: 4/6 · Bài 3: 4/6 · Bài 4: 6/6 · Bài 5: 5/6 · Bài 6: 3/5 · Bài 7: 1/1

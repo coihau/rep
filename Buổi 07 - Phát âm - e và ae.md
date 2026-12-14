@@ -2,7 +2,7 @@
 
 _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
 
-[← Buổi 6](<Buổi 06 - Ngữ pháp - Possessive case.md>) · [Tổng hợp](Common.md)
+[← Buổi 6](<Buổi 06 - Ngữ pháp - Possessive case.md>) · [Tổng hợp](Common.md) · [Buổi 8 →](<Buổi 08 - Từ vựng - Friends and people.md>)
 
 ## Luyện nghe – Phân biệt âm
 
