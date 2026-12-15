@@ -2,13 +2,13 @@
 
 > **Dành cho AI đọc trước khi hỗ trợ học viên.** File này tóm tắt điểm mạnh, điểm yếu và các lỗi lặp lại của học viên, rút ra từ kết quả thật trong các file buổi học. Khi giảng bài, ra bài tập hay chấm bài, hãy ưu tiên các mục ở phần "Điểm yếu" và "Ưu tiên luyện tập", và dùng đúng chủ đề, từ vựng đã học.
 >
-> **Cập nhật lần cuối:** 14/12/2026 · **Dữ liệu:** Buổi 1–8 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
+> **Cập nhật lần cuối:** 15/12/2026 · **Dữ liệu:** Buổi 1–9 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
 
 ## Tổng quan
 
 - **Chương trình:** PREP VSTEP A2, chặng Bản lề (app.prepedu.com). Học xen kẽ ba dạng buổi: Phát âm → Từ vựng → Ngữ pháp.
 - **Học viên:** người Việt, giải thích bằng tiếng Việt sẽ dễ hiểu hơn. Trình độ thực tế khoảng A2: hiểu tốt khi nhận diện và chọn đáp án, yếu hơn khi phải tự tạo câu (viết, nói, sắp xếp câu).
-- **Tổng kết quả:** 680/790 câu đúng (≈ 86%).
+- **Tổng kết quả:** 775/898 câu đúng (≈ 86%).
 
 | Buổi | Nội dung | Kết quả | Tỷ lệ |
 |---|---|---|---|
@@ -20,14 +20,15 @@
 | 6 | Ngữ pháp Possessive case + giới từ chỉ nơi chốn | 99/107 | 93% |
 | 7 | Phát âm /e/ vs /æ/ | 42/47 | 89% |
 | 8 | Từ vựng Friends and people | 118/138 | 86% |
+| 9 | Ngữ pháp Present Continuous | 95/108 | 88% |
 
-**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm).
+**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm). Ngữ pháp: Buổi 3 86% → Buổi 6 93% → Buổi 9 88% – nắm chắc cấu trúc am/is/are + V-ing khi chọn đáp án (nhận dạng, điền từ, sửa lỗi, True/False/Not Given đều gần tối đa), nhưng vẫn mất điểm ở sắp xếp câu phức, trả lời câu hỏi bằng câu hoàn chỉnh, viết (59, 61 điểm) và nói (52 điểm).
 
 ## Điểm mạnh
 
 - **Từ vựng theo chủ đề:** nhớ nghĩa, nối từ, điền từ theo ngữ cảnh gần như đúng hết. Đã nắm chắc từ vựng về trường học, phòng và đồ vật trong nhà; Buổi 8 nối từ/định nghĩa về tính cách và ngoại hình đúng hết (friendly, generous, curly, blonde, cheek…).
-- **Ngữ pháp dạng trắc nghiệm:** chọn câu đúng/sai về sở hữu cách ('s), giới từ vị trí (in, on, under, next to, between, behind, in front of), thì hiện tại đơn.
-- **Đọc hiểu thông tin trực tiếp:** trả lời tốt khi đáp án nằm sẵn trong đoạn văn, kể cả câu hỏi "Why…?" tìm lý do sau "because" (Buổi 8: 6/6, 6/6).
+- **Ngữ pháp dạng trắc nghiệm:** chọn câu đúng/sai về sở hữu cách ('s), giới từ vị trí (in, on, under, next to, between, behind, in front of), thì hiện tại đơn; Buổi 9: chia am/is/are theo chủ ngữ (kể cả "A group is…"), sửa lỗi "They is/I are", quy tắc gấp đôi phụ âm (run → running), đoán hành động theo bối cảnh (6/6).
+- **Đọc hiểu thông tin trực tiếp:** trả lời tốt khi đáp án nằm sẵn trong đoạn văn, kể cả câu hỏi "Why…?" tìm lý do sau "because" (Buổi 8: 6/6, 6/6). Buổi 9: True/False/Not Given đạt 6/6 ở cả phần đọc và phần nghe.
 - **Câu cảm thán What + a + adj + noun + S + V!** đã làm đúng một lần (What a lovely girl Mia is!), dù câu tương tự vẫn còn sai.
 - **Trọng âm từ hai âm tiết** phần lớn đạt 100 điểm (FRIENDly, ACTive, BATHroom…).
 
@@ -51,9 +52,10 @@
 - **So sánh nhất:** viết "hard-working the most student" → đúng: **the most hard-working student**.
 - **Câu cảm thán:** viết "What Alex a polite boy is!" → đúng: **What a polite boy Alex is!**
 - **Hiện tại tiếp diễn + cụm danh từ:** viết "Ella is an attractive wearing dress" → đúng: **is wearing an attractive dress**.
+- **Sắp xếp câu hiện tại tiếp diễn (Buổi 9, sai 7 câu):** "studying not enough hard" → **not studying hard enough**; "English for your test" → **for your English test**; "I Am speaking loudly… too" → **Am I speaking too loudly…**; "at that me like" → **at me like that**; "so in loud right yard the now" → **so loud in the yard right now**; "the trip school" → **the school trip** (danh từ ghép: danh từ phụ đứng trước). Quên dấu chấm cuối câu cũng bị tính sai.
 
 ### 3. Đọc hiểu True / False / Not Given
-- Nhầm **False** với **Not Given** theo cả hai chiều.
+- Nhầm **False** với **Not Given** theo cả hai chiều. (Buổi 9: 12/12 câu đúng – tiến bộ.)
 - Chọn True/False khi bài không nói đến (Not Given).
 - Sai khi cần suy luận một bước: "ở căn hộ bên cạnh" nghĩa là cùng tòa nhà.
 - Đọc lướt nên nhầm giới từ đối nghĩa: behind / in front of.
@@ -65,14 +67,16 @@
 - **Câu thiếu động từ:** "The lamp between the table…", "The carpet under the table…"; vẫn lặp lại ở Buổi 8: "he never nervous his homework" → **he is never nervous about his homework**.
 - **Đại từ/tính từ sở hữu và mạo từ:** "share him snacks" → **his snacks**; "she is pretty and cute girl" → **a pretty and cute girl**; "a brown eyes" → **brown eyes**; "He is a pretty and cute" → **He is cute** (pretty thường dùng cho nữ); "my admire" → **the person I admire**.
 - **Dùng "They are" thay cho "There are":** "They are two armchair" → **There are two armchairs**.
-- **Chính tả:** allway(s), sometime(s), footbal(l), dowload (download), self (shelf), parth (path).
+- **Chính tả:** allway(s), sometime(s), footbal(l), dowload (download), self (shelf), parth (path); Buổi 9: runing, organnizing, "game are" (games area).
 - **Viết hoa:** "i", "My Bed"; vẫn lặp lại ở Buổi 8: câu bắt đầu bằng "he".
 - **Thiếu yêu cầu đề bài:** viết ít câu hơn yêu cầu; không dùng cấu trúc trọng tâm của buổi (vd: chưa dùng sở hữu cách ở Buổi 6). Vẫn lặp lại ở Buổi 8: chỉ 2 câu cho đề 5–6 câu, không tả ngoại hình (45 điểm, Chưa đạt).
 - **Lệch trọng tâm:** Buổi 8 tả bạn Nam rồi chuyển sang tả em gái của Nam ở hai câu cuối.
+- **Buổi 9 (hiện tại tiếp diễn):** viết "I am enjoying in a party" → **I am enjoying the party / We are having fun at a birthday party**; "They are feeling happy" (dùng được nhưng chưa nêu bối cảnh công viên); chỉ viết 3 câu cho đề 4–5 câu (vẫn lặp lại, cả hai bài viết); bỏ dấu chấm cuối câu; trả lời câu hỏi Yes/No: "Yes, She is doing" → **Yes, she is**; trả lời câu hỏi "What are the students selling…?" bằng cụm "Foods and drinks" thay vì câu hoàn chỉnh.
+- **Nhận xét AI chấm (Buổi 9):** viết 61 điểm (chưa nhắc bối cảnh công viên) và 59 điểm (thiếu 1–2 câu, "in a party"); checklist 0/4 và 0/5.
 - **Nhận xét AI chấm (Buổi 8):** checklist cả hai bài 0/4 – chưa dùng đủ khuôn S + be + adj, S + has + adj + noun, because + mệnh đề; AI gợi ý thêm câu tả ngoại hình cụ thể ("He is tall and has short black hair", "He has a kind face and a cheerful smile").
 
 ### 5. Nói tự do (điểm 52–58)
-- Tốc độ khoảng 42 từ/phút (mức tự nhiên 100–150).
+- Tốc độ khoảng 42 từ/phút (mức tự nhiên 100–150); Buổi 9: 57 từ/phút, có filler word "uh", 52 điểm, checklist 0/3.
 - Câu nói đứt quãng, thiếu động từ, ý chưa liền mạch.
 
 ### 6. Từ vựng hay nhầm
@@ -84,7 +88,7 @@
 - secondary school / playground
 - Tính cách: helpful / generous; friendly / shy; patient / confident; hard-working / patient.
 - Ngoại hình: curly (xoăn) / blonde (màu tóc); điền đảo eye ↔ good-looking.
-- Dạng "chọn TẤT CẢ đáp án đúng": thường bỏ sót đáp án – vẫn lặp lại và nặng hơn ở Buổi 8 (2/6): cả 4 câu sai đều do chọn thiếu (creative, clever; lovely; "He is shy sometimes"; explaining questions).
+- Dạng "chọn TẤT CẢ đáp án đúng": thường bỏ sót đáp án – vẫn lặp lại và nặng hơn ở Buổi 8 (2/6): cả 4 câu sai đều do chọn thiếu (creative, clever; lovely; "He is shy sometimes"; explaining questions). Buổi 9 (5/6): vẫn bỏ sót "Is my mother cooking dinner in the kitchen?" (chỉ chọn câu khẳng định, quên dạng nghi vấn).
 
 ## Nhật ký nhận xét theo buổi
 
@@ -136,13 +140,20 @@
 - T/F/NG (Vocab Challenge) 4/6: bỏ qua diễn đạt tương đương → Not Given; nhầm clean/dirty.
 - Viết 60 (Đạt) và 45 (Chưa đạt): AI nhận xét lệch trọng tâm (tả em gái), quá ít câu, thiếu chi tiết ngoại hình; lỗi "share him snacks", "He has are", "he never nervous", viết thường đầu câu.
 
+### Buổi 9 – Ngữ pháp Present Continuous · 95/108 (88%)
+- Nhận dạng cấu trúc và chia am/is/are tốt: nhận dạng, điền từ, sửa lỗi sau video, True/False/Not Given đều đạt tối đa hoặc gần tối đa.
+- Sai khi sắp xếp câu phức/câu hỏi (7 câu): thứ tự "hard enough", "English test", "me like that", "so loud in the yard", "school trip"; quên dấu chấm.
+- Trả lời câu hỏi từ đoạn văn: "they are in library" thay vì In the library, "Yes, She is doing" thay vì Yes, she is, "Foods and drinks" thay vì câu hoàn chỉnh.
+- Suy luận theo bối cảnh: 5/6, nhầm "It is snowing" cho trời tối có sấm; "chọn tất cả" bỏ sót câu hỏi nghi vấn.
+- Viết 61 và 59 điểm: thiếu 1–2 câu so với đề, chưa nêu bối cảnh (park / birthday party), "enjoying in a party". Nói 52 điểm: 57 từ/phút, có "uh".
+
 ## Đã khắc phục
 
 - _(Chưa có. Chuyển lỗi vào đây khi nó không còn xuất hiện trong 2 buổi liên tiếp có dạng bài tương ứng.)_
 
 ## Ưu tiên luyện tập
 
-1. **Viết (đang yếu nhất, 45–63 điểm):** đếm đủ số câu đề yêu cầu trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
+1. **Viết (đang yếu nhất, 45–63 điểm; Buổi 9: 59, 61):** đếm đủ số câu đề yêu cầu trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
 2. **Khuôn câu cố định**, luyện bằng sắp xếp câu và tự đặt câu:
    - S + is/are + always + adj · S + always + V(s)
    - S + does not + usually + V · How often + does + S + V?
@@ -150,6 +161,7 @@
    - the most + adj + noun · What + a/an + adj + noun + S + V!
    - tính từ: hình dạng/đặc điểm + màu sắc + danh từ (curly brown hair, round pink cheeks)
    - forget to V / love V-ing / before V-ing
+   - am/is/are + not + V-ing + trạng từ (not studying hard enough) · Am/Is/Are + S + V-ing + cụm giới từ + cụm thời gian (right now) · danh từ ghép (school trip, English test)
 3. **"Chọn tất cả":** xét từng phương án một, đánh dấu Đúng/Sai cho cả danh sách rồi mới nộp; không dừng khi đã tìm được 2–3 đáp án.
 4. **Cặp tối thiểu (minimal pairs):** ship/sheep, full/fool, pull/pool, bed/bad, pen/pan. Nghe, nhại theo, tự thu âm. Riêng /æ/: mở miệng rộng, hạ hàm.
 5. **True/False/Not Given theo hai bước:** "Bài có nói đến không, kể cả bằng từ khác?" (không → Not Given) → "Có ngược lại không?" (có → False, không → True).

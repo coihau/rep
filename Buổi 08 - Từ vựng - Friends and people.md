@@ -2,7 +2,7 @@
 
 _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
 
-[← Buổi 7](<Buổi 07 - Phát âm - e và ae.md>) · [Tổng hợp](Common.md)
+[← Buổi 7](<Buổi 07 - Phát âm - e và ae.md>) · [Tổng hợp](Common.md) · [Buổi 9 →](<Buổi 09 - Ngữ pháp - Present Continuous.md>)
 
 _Ghi chú: buổi này có thêm section "Video – Từ trong ngữ cảnh" (1 Exercise + câu hỏi tương tác trong video) – bỏ qua theo quy ước không lấy phần video._
 
