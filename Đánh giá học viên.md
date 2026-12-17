@@ -2,13 +2,13 @@
 
 > **Dành cho AI đọc trước khi hỗ trợ học viên.** File này tóm tắt điểm mạnh, điểm yếu và các lỗi lặp lại của học viên, rút ra từ kết quả thật trong các file buổi học. Khi giảng bài, ra bài tập hay chấm bài, hãy ưu tiên các mục ở phần "Điểm yếu" và "Ưu tiên luyện tập", và dùng đúng chủ đề, từ vựng đã học.
 >
-> **Cập nhật lần cuối:** 15/12/2026 · **Dữ liệu:** Buổi 1–9 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
+> **Cập nhật lần cuối:** 17/12/2026 · **Dữ liệu:** Buổi 1–11 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
 
 ## Tổng quan
 
 - **Chương trình:** PREP VSTEP A2, chặng Bản lề (app.prepedu.com). Học xen kẽ ba dạng buổi: Phát âm → Từ vựng → Ngữ pháp.
 - **Học viên:** người Việt, giải thích bằng tiếng Việt sẽ dễ hiểu hơn. Trình độ thực tế khoảng A2: hiểu tốt khi nhận diện và chọn đáp án, yếu hơn khi phải tự tạo câu (viết, nói, sắp xếp câu).
-- **Tổng kết quả:** 775/898 câu đúng (≈ 86%).
+- **Tổng kết quả:** 880/1031 câu đúng (≈ 85%).
 
 | Buổi | Nội dung | Kết quả | Tỷ lệ |
 |---|---|---|---|
@@ -21,8 +21,10 @@
 | 7 | Phát âm /e/ vs /æ/ | 42/47 | 89% |
 | 8 | Từ vựng Friends and people | 118/138 | 86% |
 | 9 | Ngữ pháp Present Continuous | 95/108 | 88% |
+| 10 | Phát âm /ʌ/ vs /ɑː/ | 30/43 | 70% |
+| 11 | Từ vựng Family | 75/90 | 83% |
 
-**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm). Ngữ pháp: Buổi 3 86% → Buổi 6 93% → Buổi 9 88% – nắm chắc cấu trúc am/is/are + V-ing khi chọn đáp án (nhận dạng, điền từ, sửa lỗi, True/False/Not Given đều gần tối đa), nhưng vẫn mất điểm ở sắp xếp câu phức, trả lời câu hỏi bằng câu hoàn chỉnh, viết (59, 61 điểm) và nói (52 điểm).
+**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm). Ngữ pháp: Buổi 3 86% → Buổi 6 93% → Buổi 9 88% – nắm chắc cấu trúc am/is/are + V-ing khi chọn đáp án (nhận dạng, điền từ, sửa lỗi, True/False/Not Given đều gần tối đa), nhưng vẫn mất điểm ở sắp xếp câu phức, trả lời câu hỏi bằng câu hoàn chỉnh, viết (59, 61 điểm) và nói (52 điểm). **Buổi 10–11:** phát âm /ʌ/–/ɑː/ tụt còn 70% (Buổi 7: 89%), nghe và nhận âm trong từ còn lẫn; từ vựng Family 83% (Buổi 8: 86%), viết vẫn thiếu rất nhiều từ so với đề (44, 51 điểm).
 
 ## Điểm mạnh
 
@@ -30,6 +32,8 @@
 - **Ngữ pháp dạng trắc nghiệm:** chọn câu đúng/sai về sở hữu cách ('s), giới từ vị trí (in, on, under, next to, between, behind, in front of), thì hiện tại đơn; Buổi 9: chia am/is/are theo chủ ngữ (kể cả "A group is…"), sửa lỗi "They is/I are", quy tắc gấp đôi phụ âm (run → running), đoán hành động theo bối cảnh (6/6).
 - **Đọc hiểu thông tin trực tiếp:** trả lời tốt khi đáp án nằm sẵn trong đoạn văn, kể cả câu hỏi "Why…?" tìm lý do sau "because" (Buổi 8: 6/6, 6/6). Buổi 9: True/False/Not Given đạt 6/6 ở cả phần đọc và phần nghe.
 - **Câu cảm thán What + a + adj + noun + S + V!** đã làm đúng một lần (What a lovely girl Mia is!), dù câu tương tự vẫn còn sai.
+- **Family (Buổi 11):** nối từ – nghĩa đúng hết; dùng tốt look after, get along with, spend time with khi sắp xếp câu; bring up / grow up đúng ở bài trắc nghiệm cách dùng nhưng còn chọn nhầm "grew up" thay "brought up" ở một câu điền từ.
+- **Buổi 10:** nhấn trọng âm từ đạt 100 điểm cả 6 từ (kể cả supPORtive); đọc câu đạt 81–83 điểm ở 4/5 câu.
 - **Trọng âm từ hai âm tiết** phần lớn đạt 100 điểm (FRIENDly, ACTive, BATHroom…).
 
 ## Điểm yếu và lỗi lặp lại
@@ -40,6 +44,10 @@
 - **Đọc /æ/ chưa chuẩn:** "bad" được 74, "pat" được 68 điểm.
 - **Trọng âm sai** ở từ ghép và từ nhiều âm tiết: BOOKshelf, creATive, geOGraphy đều 0 điểm.
 - **Nhấn câu:** hay chọn động từ thay vì danh từ mang thông tin chính ("sent" thay vì "message"); bỏ sót từ nội dung ("wood").
+
+- **Buổi 10 – lẫn /ʌ/ và /ɑː/ (yếu mới):** nghe/nhận âm: cousin, mother, uncle, funny bị chọn /ɑː/ (đúng /ʌ/); chọn "uncle" cho âm /ɑː/ (đúng "grandpa"); chọn "funny" là từ không có /ʌ/ (đúng "aunt"); đếm /ʌ/ trong "My uncle loves funny jokes" ra 2 (đúng 3).
+- **Buổi 10 – đọc từ đơn:** cousin 34, mother 60, uncle 71 điểm (chưa đạt); funny 93, grandpa 82. Câu "My grandpa always takes care of our family." 76 điểm.
+- **Nhấn câu (vẫn lặp lại ở Buổi 10):** "Ella's funny brother tells great jokes" chọn "Ella's, great" (đúng: nhấn funny, great…).
 
 ### 2. Trật tự từ khi sắp xếp hoặc tự đặt câu
 - **Trạng từ tần suất đi với phủ định:** viết "usually does not", "doesn't sometimes" → đúng: **does not usually**, **sometimes doesn't**.
@@ -54,6 +62,8 @@
 - **Hiện tại tiếp diễn + cụm danh từ:** viết "Ella is an attractive wearing dress" → đúng: **is wearing an attractive dress**.
 - **Sắp xếp câu hiện tại tiếp diễn (Buổi 9, sai 7 câu):** "studying not enough hard" → **not studying hard enough**; "English for your test" → **for your English test**; "I Am speaking loudly… too" → **Am I speaking too loudly…**; "at that me like" → **at me like that**; "so in loud right yard the now" → **so loud in the yard right now**; "the trip school" → **the school trip** (danh từ ghép: danh từ phụ đứng trước). Quên dấu chấm cuối câu cũng bị tính sai.
 
+- **Buổi 11:** "bring up me" → **bring me up** (đại từ đứng giữa); "includes parents and her two siblings" → **includes her parents and two siblings**.
+
 ### 3. Đọc hiểu True / False / Not Given
 - Nhầm **False** với **Not Given** theo cả hai chiều. (Buổi 9: 12/12 câu đúng – tiến bộ.)
 - Chọn True/False khi bài không nói đến (Not Given).
@@ -61,7 +71,9 @@
 - Đọc lướt nên nhầm giới từ đối nghĩa: behind / in front of.
 - Buổi 8 (vẫn lặp lại): chọn Not Given khi bài diễn đạt khác ("think his personality is great" = **like his personality** → True); chọn True cho "Alex wears dirty clothes" khi bài nói "clean clothes" (→ False).
 
-### 4. Viết tự do (điểm 45–70, phần lớn dưới mức 70)
+- Buổi 11 (5/6): "Mia's aunt gives her money every month" chọn False khi bài không nhắc tiền → **Not Given**.
+
+### 4. Viết tự do (điểm 44–70, phần lớn dưới mức 70)
 - **Chia động từ:** "I does not"; Buổi 8: "he always share" → **shares**, "he had" (đang tả hiện tại) → **has**, "He has are blue eyes" → **He has blue eyes**.
 - **Mẫu động từ:** "forget check" → forget **to** check; "love study" → love **studying**; "before go" → before **going**; "join to workshop" → **join the** workshop.
 - **Câu thiếu động từ:** "The lamp between the table…", "The carpet under the table…"; vẫn lặp lại ở Buổi 8: "he never nervous his homework" → **he is never nervous about his homework**.
@@ -75,11 +87,18 @@
 - **Nhận xét AI chấm (Buổi 9):** viết 61 điểm (chưa nhắc bối cảnh công viên) và 59 điểm (thiếu 1–2 câu, "in a party"); checklist 0/4 và 0/5.
 - **Nhận xét AI chấm (Buổi 8):** checklist cả hai bài 0/4 – chưa dùng đủ khuôn S + be + adj, S + has + adj + noun, because + mệnh đề; AI gợi ý thêm câu tả ngoại hình cụ thể ("He is tall and has short black hair", "He has a kind face and a cheerful smile").
 
+- **Buổi 11 – chia động từ và "be":** "usualy caring my sibling brother" → **usually care for my brother**; "My father always supportive" → **is always supportive**; "my mother is caring me" → **takes care of me**; "My family live" → **lives**; "There a 4 people" → **There are four people**.
+- **Buổi 11 – cụm từ:** "join to family reunion" (vẫn lặp lại) → **join a family reunion**; "All relatives are meet" → **All relatives meet**; "household grandparents" → **my grandparents' household**; "extend family reunion" → **my extended family had a reunion**; "last yeat" → **last year** (kể chuyện năm ngoái phải dùng quá khứ).
+- **Buổi 11 – chính tả và đại từ:** usualy, carring, youger, becase, yeat; "her busy" → **she is busy**; viết thường "i".
+- **Nhận xét AI chấm (Buổi 11):** 44 điểm (33/60–80 từ, checklist 0/4); 51 điểm (57/90–120 từ, checklist 0/3). Cần thêm chi tiết: tuổi, nghề, sở thích, hoạt động chung.
+
 ### 5. Nói tự do (điểm 52–58)
 - Tốc độ khoảng 42 từ/phút (mức tự nhiên 100–150); Buổi 9: 57 từ/phút, có filler word "uh", 52 điểm, checklist 0/3.
 - Câu nói đứt quãng, thiếu động từ, ý chưa liền mạch.
 
 ### 6. Từ vựng hay nhầm
+- Buổi 11: close-knit / supportive; loving / caring; look after (chăm sóc) / grow up (lớn lên) / spend time with; "caring" là tính từ, không dùng thay "looks after"; "takes care" khác **be supportive of**.
+- Buổi 11: chủ ngữ số ít: "Soo **looks** after Jay" (viết thiếu -s).
 - lesson / homework / exam
 - history / geography
 - kitchen sink / bathroom sink
@@ -147,13 +166,25 @@
 - Suy luận theo bối cảnh: 5/6, nhầm "It is snowing" cho trời tối có sấm; "chọn tất cả" bỏ sót câu hỏi nghi vấn.
 - Viết 61 và 59 điểm: thiếu 1–2 câu so với đề, chưa nêu bối cảnh (park / birthday party), "enjoying in a party". Nói 52 điểm: 57 từ/phút, có "uh".
 
+### Buổi 10 – Phát âm /ʌ/ vs /ɑː/ · 30/43 (70%)
+- Nghe phân biệt 12/17; hay chọn /ɑː/ cho từ có /ʌ/ (cousin, mother, uncle, funny).
+- Đọc từ đơn: cousin 34, mother 60, uncle 71; trọng âm từ 100 điểm cả 6 từ.
+- Bài trắc nghiệm nhận âm trong phần Nói chỉ 1/4.
+- Đọc câu 81–83 điểm, riêng câu có "takes care of our family" 76.
+
+### Buổi 11 – Từ vựng Family · 75/90 (83%)
+- Nhớ nghĩa tốt; điền từ từ danh sách chỉ 3/6 (nhầm dạng từ: takes care, caring, "width").
+- Chọn tính từ theo tình huống 3/5 (close-knit/supportive, caring/loving).
+- Sắp xếp câu sai 2: "bring up me", vị trí "her".
+- Viết 44 (Chưa đạt) và 51 (Đạt): mới được khoảng một nửa số từ yêu cầu; thiếu "is", sai chia động từ, lỗi chính tả.
+
 ## Đã khắc phục
 
 - _(Chưa có. Chuyển lỗi vào đây khi nó không còn xuất hiện trong 2 buổi liên tiếp có dạng bài tương ứng.)_
 
 ## Ưu tiên luyện tập
 
-1. **Viết (đang yếu nhất, 45–63 điểm; Buổi 9: 59, 61):** đếm đủ số câu đề yêu cầu trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
+1. **Viết (đang yếu nhất; Buổi 11: 44, 51 điểm):** đạt đủ số từ đề yêu cầu (60–80 hoặc 90–120 từ); đếm đủ số câu đề yêu cầu trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
 2. **Khuôn câu cố định**, luyện bằng sắp xếp câu và tự đặt câu:
    - S + is/are + always + adj · S + always + V(s)
    - S + does not + usually + V · How often + does + S + V?
@@ -163,7 +194,7 @@
    - forget to V / love V-ing / before V-ing
    - am/is/are + not + V-ing + trạng từ (not studying hard enough) · Am/Is/Are + S + V-ing + cụm giới từ + cụm thời gian (right now) · danh từ ghép (school trip, English test)
 3. **"Chọn tất cả":** xét từng phương án một, đánh dấu Đúng/Sai cho cả danh sách rồi mới nộp; không dừng khi đã tìm được 2–3 đáp án.
-4. **Cặp tối thiểu (minimal pairs):** ship/sheep, full/fool, pull/pool, bed/bad, pen/pan. Nghe, nhại theo, tự thu âm. Riêng /æ/: mở miệng rộng, hạ hàm.
+4. **Cặp tối thiểu (minimal pairs):** /ʌ/–/ɑː/ (cup/car, cut/cart; cousin, mother, uncle đều là /ʌ/), ship/sheep, full/fool, pull/pool, bed/bad, pen/pan. Nghe, nhại theo, tự thu âm. Riêng /æ/: mở miệng rộng, hạ hàm.
 5. **True/False/Not Given theo hai bước:** "Bài có nói đến không, kể cả bằng từ khác?" (không → Not Given) → "Có ngược lại không?" (có → False, không → True).
 6. **Từ tính cách dễ nhầm:** helpful (giúp đỡ) / generous (cho, chia sẻ); patient (chờ đợi) / confident (tự tin) / hard-working (chăm chỉ).
 7. **Nói:** đọc to bài viết của chính mình 2–3 lần trước khi thu âm để tăng tốc độ và độ trôi chảy.

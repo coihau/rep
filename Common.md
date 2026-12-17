@@ -1,4 +1,4 @@
-# PREP VSTEP A2 – Tổng hợp (Buổi 1–9)
+# PREP VSTEP A2 – Tổng hợp (Buổi 1–11)
 
 _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
 
@@ -23,6 +23,8 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 | [Buổi 7](<Buổi 07 - Phát âm - e và ae.md>) | Cách phát âm | /e/ vs /æ/ | 7 | 42/47 |
 | [Buổi 8](<Buổi 08 - Từ vựng - Friends and people.md>) | Từ vựng | Friends and people | 28 | 118/138 |
 | [Buổi 9](<Buổi 09 - Ngữ pháp - Present Continuous.md>) | Ngữ pháp | Present Continuous | 22 | 95/108 |
+| [Buổi 10](<Buổi 10 - Phát âm - a ngắn và a dài.md>) | Cách phát âm | /ʌ/ vs /ɑː/ | 8 | 30/43 |
+| [Buổi 11](<Buổi 11 - Từ vựng - Family.md>) | Từ vựng | Family | 20 | 75/90 |
 
 _Kết quả = tổng số câu đúng / tổng số câu của các bài trong buổi (bài viết, bài nói AI chấm tính 1/1)._
 
@@ -84,3 +86,16 @@ _Kết quả = tổng số câu đúng / tổng số câu của các bài trong 
 - **Luyện nhận dạng cấu trúc:** Bài 1: 6/6 · Bài 2: 5/6 · Bài 3: 6/6 · Bài 4: 6/6 · Bài 5: 4/6 · Bài 6: 5/5
 - **Luyện có kiểm soát:** Bài 1: 6/6 · Bài 2: 5/5 · Bài 3: 6/6 · Bài 4: 5/5 · Bài 5: 3/5 · Bài 6: 4/4 · Bài 7: 6/6 · Bài 8: 2/5 · Bài 9: 1/1
 - **Viết & Nói tự do:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 3/5 · Bài 4: 5/6 · Bài 5: 3/5 · Bài 6: 1/1 · Bài 7: 1/1
+
+### [Buổi 10 – Cách phát âm: /ʌ/ vs /ɑː/](<Buổi 10 - Phát âm - a ngắn và a dài.md>)
+
+- **Luyện nghe – Phân biệt âm:** Bài 1: 4/6 · Bài 2: 4/6 · Bài 3: 4/5
+- **Luyện nói – AI chấm:** Bài 1: 5/6 · Bài 2: 2/5 · Bài 3: 6/6 · Bài 4: 1/4 · Bài 5: 4/5
+
+### [Buổi 11 – Từ vựng: Family](<Buổi 11 - Từ vựng - Family.md>)
+
+- **Flashcard – Ghi nhớ từ:** Bài 1: 1/1 · Bài 2: 3/5 · Bài 3: 5/6
+- **Luyện nhận diện từ:** Bài 1: 5/6 · Bài 2: 5/6 · Bài 3: 3/6 · Bài 4: 3/3
+- **Đọc hiểu & Viết ngắn:** Bài 1: 5/6 · Bài 2: 3/4 · Bài 3: 5/6 · Bài 4: 6/6 · Bài 5: 3/3 · Bài 6: 1/1
+- **Vocab in Action – Từ nền tảng:** Bài 1: 5/5 · Bài 2: 3/4 · Bài 3: 5/6
+- **Vocab Challenge – Từ mở rộng:** Bài 1: 5/6 · Bài 2: 4/4 · Bài 3: 4/5 · Bài 4: 1/1
