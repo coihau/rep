@@ -2,13 +2,13 @@
 
 > **Dành cho AI đọc trước khi hỗ trợ học viên.** File này tóm tắt điểm mạnh, điểm yếu và các lỗi lặp lại của học viên, rút ra từ kết quả thật trong các file buổi học. Khi giảng bài, ra bài tập hay chấm bài, hãy ưu tiên các mục ở phần "Điểm yếu" và "Ưu tiên luyện tập", và dùng đúng chủ đề, từ vựng đã học.
 >
-> **Cập nhật lần cuối:** 17/12/2026 · **Dữ liệu:** Buổi 1–11 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
+> **Cập nhật lần cuối:** 18/12/2026 · **Dữ liệu:** Buổi 1–12 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
 
 ## Tổng quan
 
 - **Chương trình:** PREP VSTEP A2, chặng Bản lề (app.prepedu.com). Học xen kẽ ba dạng buổi: Phát âm → Từ vựng → Ngữ pháp.
 - **Học viên:** người Việt, giải thích bằng tiếng Việt sẽ dễ hiểu hơn. Trình độ thực tế khoảng A2: hiểu tốt khi nhận diện và chọn đáp án, yếu hơn khi phải tự tạo câu (viết, nói, sắp xếp câu).
-- **Tổng kết quả:** 880/1031 câu đúng (≈ 85%).
+- **Tổng kết quả:** 958/1116 câu đúng (≈ 86%).
 
 | Buổi | Nội dung | Kết quả | Tỷ lệ |
 |---|---|---|---|
@@ -23,8 +23,9 @@
 | 9 | Ngữ pháp Present Continuous | 95/108 | 88% |
 | 10 | Phát âm /ʌ/ vs /ɑː/ | 30/43 | 70% |
 | 11 | Từ vựng Family | 75/90 | 83% |
+| 12 | Ngữ pháp Have got + danh từ số ít/số nhiều | 78/85 | 92% |
 
-**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm). Ngữ pháp: Buổi 3 86% → Buổi 6 93% → Buổi 9 88% – nắm chắc cấu trúc am/is/are + V-ing khi chọn đáp án (nhận dạng, điền từ, sửa lỗi, True/False/Not Given đều gần tối đa), nhưng vẫn mất điểm ở sắp xếp câu phức, trả lời câu hỏi bằng câu hoàn chỉnh, viết (59, 61 điểm) và nói (52 điểm). **Buổi 10–11:** phát âm /ʌ/–/ɑː/ tụt còn 70% (Buổi 7: 89%), nghe và nhận âm trong từ còn lẫn; từ vựng Family 83% (Buổi 8: 86%), viết vẫn thiếu rất nhiều từ so với đề (44, 51 điểm).
+**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm). Ngữ pháp: Buổi 3 86% → Buổi 6 93% → Buổi 9 88% – nắm chắc cấu trúc am/is/are + V-ing khi chọn đáp án (nhận dạng, điền từ, sửa lỗi, True/False/Not Given đều gần tối đa), nhưng vẫn mất điểm ở sắp xếp câu phức, trả lời câu hỏi bằng câu hoàn chỉnh, viết (59, 61 điểm) và nói (52 điểm). **Buổi 10–11:** phát âm /ʌ/–/ɑː/ tụt còn 70% (Buổi 7: 89%), nghe và nhận âm trong từ còn lẫn; từ vựng Family 83% (Buổi 8: 86%), viết vẫn thiếu rất nhiều từ so với đề (44, 51 điểm). **Buổi 12:** ngữ pháp Have got 92% (Buổi 3: 86% → 6: 93% → 9: 88% → 12: 92%) – chia have/has got theo chủ ngữ, nối vế câu, đọc hiểu đoạn "Ben's big family" đều gần tối đa; mất điểm ở thứ tự nhiều tính từ khi sắp xếp câu, nhận ra câu phủ định (haven't got), T/F/NG, chính tả, và viết (66, 49 điểm) / nói (51 điểm) vẫn thiếu câu theo yêu cầu đề.
 
 ## Điểm mạnh
 
@@ -33,6 +34,7 @@
 - **Đọc hiểu thông tin trực tiếp:** trả lời tốt khi đáp án nằm sẵn trong đoạn văn, kể cả câu hỏi "Why…?" tìm lý do sau "because" (Buổi 8: 6/6, 6/6). Buổi 9: True/False/Not Given đạt 6/6 ở cả phần đọc và phần nghe.
 - **Câu cảm thán What + a + adj + noun + S + V!** đã làm đúng một lần (What a lovely girl Mia is!), dù câu tương tự vẫn còn sai.
 - **Family (Buổi 11):** nối từ – nghĩa đúng hết; dùng tốt look after, get along with, spend time with khi sắp xếp câu; bring up / grow up đúng ở bài trắc nghiệm cách dùng nhưng còn chọn nhầm "grew up" thay "brought up" ở một câu điền từ.
+- **Buổi 12 – Have got:** chia have got/has got đúng theo chủ ngữ (I/we/you/they → have got; he/she/Ben/my aunt → has got), thêm -s cho danh từ số nhiều, dùng đúng mạo từ a/an ở hầu hết câu; nhận dạng cấu trúc 27/28; sắp xếp câu có "haven't got any…" và câu hỏi "Have you got…?" đúng; đọc hiểu "Ben's big family" 6/6; nối vế câu 5/5; T/F/NG ở bài Tom 5/5.
 - **Buổi 10:** nhấn trọng âm từ đạt 100 điểm cả 6 từ (kể cả supPORtive); đọc câu đạt 81–83 điểm ở 4/5 câu.
 - **Trọng âm từ hai âm tiết** phần lớn đạt 100 điểm (FRIENDly, ACTive, BATHroom…).
 
@@ -55,13 +57,13 @@
 - **Tính từ sở hữu, tính từ đứng trước danh từ:** viết "subject favourite", "favourite his show", "Your are shoes" → đúng: **favourite subject**, **his favourite show**, **Your shoes are**.
 - **Mạo từ "the":** thừa ("the the microwave") hoặc thiếu ("in kitchen", "use school laboratory").
 - **Câu dài nhiều cụm giới từ:** đảo thứ tự các cụm; chưa biết nơi chốn thường đứng trước thời gian ("at the canteen during break time").
-- **Trạng từ tần suất với "to be"** (vẫn lặp lại ở Buổi 8, 2 câu): viết "Ben always is helpful", "The nurse always is patient" → đúng: **is always** (đứng sau to be, trước động từ thường).
 - **Thứ tự hai tính từ:** viết "brown curly hair" → đúng: **curly brown hair** (hình dạng/đặc điểm trước màu sắc).
 - **So sánh nhất:** viết "hard-working the most student" → đúng: **the most hard-working student**.
 - **Câu cảm thán:** viết "What Alex a polite boy is!" → đúng: **What a polite boy Alex is!**
 - **Hiện tại tiếp diễn + cụm danh từ:** viết "Ella is an attractive wearing dress" → đúng: **is wearing an attractive dress**.
 - **Sắp xếp câu hiện tại tiếp diễn (Buổi 9, sai 7 câu):** "studying not enough hard" → **not studying hard enough**; "English for your test" → **for your English test**; "I Am speaking loudly… too" → **Am I speaking too loudly…**; "at that me like" → **at me like that**; "so in loud right yard the now" → **so loud in the yard right now**; "the trip school" → **the school trip** (danh từ ghép: danh từ phụ đứng trước). Quên dấu chấm cuối câu cũng bị tính sai.
 
+- **Buổi 12 – thứ tự nhiều tính từ (vẫn lặp lại từ Buổi 8):** viết "a lovely nephew and a niece funny" → **a funny nephew and a lovely niece**; "three aunts and caring generous" → **three caring and generous aunts**; "a close-knit family and very supportive" → **a very close-knit and supportive family** (tính từ đứng trước danh từ, nối bằng and).
 - **Buổi 11:** "bring up me" → **bring me up** (đại từ đứng giữa); "includes parents and her two siblings" → **includes her parents and two siblings**.
 
 ### 3. Đọc hiểu True / False / Not Given
@@ -72,6 +74,7 @@
 - Buổi 8 (vẫn lặp lại): chọn Not Given khi bài diễn đạt khác ("think his personality is great" = **like his personality** → True); chọn True cho "Alex wears dirty clothes" khi bài nói "clean clothes" (→ False).
 
 - Buổi 11 (5/6): "Mia's aunt gives her money every month" chọn False khi bài không nhắc tiền → **Not Given**.
+- Buổi 12 (10/11): "Ben's uncle has got three children" chọn True khi bài không nói chú có mấy người con → **Not Given** (vẫn lặp lại: chọn True/False khi bài không nhắc đến số lượng).
 
 ### 4. Viết tự do (điểm 44–70, phần lớn dưới mức 70)
 - **Chia động từ:** "I does not"; Buổi 8: "he always share" → **shares**, "he had" (đang tả hiện tại) → **has**, "He has are blue eyes" → **He has blue eyes**.
@@ -90,10 +93,15 @@
 - **Buổi 11 – chia động từ và "be":** "usualy caring my sibling brother" → **usually care for my brother**; "My father always supportive" → **is always supportive**; "my mother is caring me" → **takes care of me**; "My family live" → **lives**; "There a 4 people" → **There are four people**.
 - **Buổi 11 – cụm từ:** "join to family reunion" (vẫn lặp lại) → **join a family reunion**; "All relatives are meet" → **All relatives meet**; "household grandparents" → **my grandparents' household**; "extend family reunion" → **my extended family had a reunion**; "last yeat" → **last year** (kể chuyện năm ngoái phải dùng quá khứ).
 - **Buổi 11 – chính tả và đại từ:** usualy, carring, youger, becase, yeat; "her busy" → **she is busy**; viết thường "i".
+- **Buổi 12 – have got (viết/nói):** "My mother hasn't not any clothes" → **hasn't got any clothes** (phủ định = haven't/hasn't + got, không thêm "not"); "I have a close-nit family" (đề yêu cầu have got) → **I have got a close-knit family**; nói "my mother has got any close" → **has got many clothes**; "I have taught three cousins" → **I have got three cousins**; "My uncel is strict but he allways loving me" → **he is always loving to me / he always loves me**; chọn "Mia has got caring mother" (thiếu a) và "small gifs" (gifts).
+- **Buổi 12 – chính tả:** foure (four), closethes (clothes), uncel (uncle), allways (always – vẫn lặp lại), close-nit (close-knit); viết thường "i have got" ở đầu câu (vẫn lặp lại).
+- **Buổi 12 – nhận ra câu phủ định:** "I ____ any homework today, so I'm free" chọn have got → **haven't got** (dấu hiệu: any, so I'm free).
+- **Nhận xét AI chấm (Buổi 12):** viết 66 điểm (đủ 4 câu, thiếu câu phủ định theo đề, checklist 0/4); viết 49 điểm (chỉ 32/60–100 từ, thiếu câu hỏi cho người đọc, "hasn't not", checklist 0/4).
 - **Nhận xét AI chấm (Buổi 11):** 44 điểm (33/60–80 từ, checklist 0/4); 51 điểm (57/90–120 từ, checklist 0/3). Cần thêm chi tiết: tuổi, nghề, sở thích, hoạt động chung.
 
 ### 5. Nói tự do (điểm 52–58)
 - Tốc độ khoảng 42 từ/phút (mức tự nhiên 100–150); Buổi 9: 57 từ/phút, có filler word "uh", 52 điểm, checklist 0/3.
+- Buổi 12: 51 điểm, 59 từ/phút, checklist 0/4; chưa dùng rút gọn I've got / she's got và chưa có câu phủ định theo đề; nhầm "have taught" thay "have got".
 - Câu nói đứt quãng, thiếu động từ, ý chưa liền mạch.
 
 ### 6. Từ vựng hay nhầm
@@ -178,13 +186,19 @@
 - Sắp xếp câu sai 2: "bring up me", vị trí "her".
 - Viết 44 (Chưa đạt) và 51 (Đạt): mới được khoảng một nửa số từ yêu cầu; thiếu "is", sai chia động từ, lỗi chính tả.
 
+### Buổi 12 – Ngữ pháp Have got + danh từ số ít/số nhiều · 78/85 (92%)
+- Nhận dạng và chọn dạng have/has got tốt (27/28); chỉ sai câu phủ định "I ____ any homework" (chọn have got, đúng haven't got).
+- Đọc hiểu "Ben's big family" 6/6; sai 1 câu T/F/NG (uncle has got three children → Not Given) và 1 chính tả (small gifs → gifts).
+- Sắp xếp câu ở Viết & Nói chỉ 2/4: thứ tự nhiều tính từ ("a lovely nephew and a niece funny", "close-knit family and very supportive"); chọn "Mia has got caring mother" (thiếu a).
+- Viết 66 (Đạt) và 49 (Chưa đạt): thiếu câu phủ định/câu hỏi theo đề, chỉ 32 từ, "hasn't not"; nói 51 điểm, 59 từ/phút, checklist 0/4.
+
 ## Đã khắc phục
 
-- _(Chưa có. Chuyển lỗi vào đây khi nó không còn xuất hiện trong 2 buổi liên tiếp có dạng bài tương ứng.)_
+- Trạng từ tần suất với "to be" (Buổi 8: "Ben always is helpful" → **is always**): không còn sai ở các bài sắp xếp câu Buổi 9, 11, 12.
 
 ## Ưu tiên luyện tập
 
-1. **Viết (đang yếu nhất; Buổi 11: 44, 51 điểm):** đạt đủ số từ đề yêu cầu (60–80 hoặc 90–120 từ); đếm đủ số câu đề yêu cầu trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
+1. **Viết (đang yếu nhất; Buổi 11: 44, 51; Buổi 12: 66, 49 điểm):** đạt đủ số từ đề yêu cầu (60–80, 60–100 hoặc 90–120 từ); đếm đủ số câu và đủ loại câu đề yêu cầu (câu phủ định, câu hỏi cho người đọc) trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
 2. **Khuôn câu cố định**, luyện bằng sắp xếp câu và tự đặt câu:
    - S + is/are + always + adj · S + always + V(s)
    - S + does not + usually + V · How often + does + S + V?
@@ -192,6 +206,7 @@
    - the most + adj + noun · What + a/an + adj + noun + S + V!
    - tính từ: hình dạng/đặc điểm + màu sắc + danh từ (curly brown hair, round pink cheeks)
    - forget to V / love V-ing / before V-ing
+   - S + has/have got + a/an + adj + noun · S + haven't/hasn't got + any + danh từ số nhiều (không thêm "not") · Have/Has + S + got + any…? · a very close-knit and supportive family / three caring and generous aunts (nhiều tính từ: nối bằng and, đứng trước danh từ)
    - am/is/are + not + V-ing + trạng từ (not studying hard enough) · Am/Is/Are + S + V-ing + cụm giới từ + cụm thời gian (right now) · danh từ ghép (school trip, English test)
 3. **"Chọn tất cả":** xét từng phương án một, đánh dấu Đúng/Sai cho cả danh sách rồi mới nộp; không dừng khi đã tìm được 2–3 đáp án.
 4. **Cặp tối thiểu (minimal pairs):** /ʌ/–/ɑː/ (cup/car, cut/cart; cousin, mother, uncle đều là /ʌ/), ship/sheep, full/fool, pull/pool, bed/bad, pen/pan. Nghe, nhại theo, tự thu âm. Riêng /æ/: mở miệng rộng, hạ hàm.
@@ -201,7 +216,7 @@
 
 ## Hướng dẫn cho AI khi hỗ trợ
 
-- Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh đơn giản ở mức A2, dùng tên nhân vật và chủ đề quen thuộc (Mia, Ben, Leo, Ella, Sam, Alex; trường học, nhà cửa, bạn bè và con người).
+- Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh đơn giản ở mức A2, dùng tên nhân vật và chủ đề quen thuộc (Mia, Ben, Leo, Ella, Sam, Alex; trường học, nhà cửa, bạn bè, con người và gia đình).
 - Khi ra bài, trộn các lỗi lặp lại ở trên vào bài mới; ưu tiên dạng sắp xếp câu, True/False/Not Given và viết 3–5 câu.
 - Khi chấm bài viết hoặc bài nói, chỉ rõ từng lỗi theo các nhóm ở phần "Điểm yếu" và đưa câu sửa hoàn chỉnh.
 - Sau mỗi buổi học mới, cập nhật file này: bảng kết quả, xu hướng, lỗi mới; xoá lỗi đã khắc phục ổn định qua 2 buổi liên tiếp.

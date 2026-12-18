@@ -2,7 +2,7 @@
 
 _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
 
-[← Buổi 10](<Buổi 10 - Phát âm - a ngắn và a dài.md>) · [Tổng hợp](Common.md)
+[← Buổi 10](<Buổi 10 - Phát âm - a ngắn và a dài.md>) · [Tổng hợp](Common.md) · [Buổi 12 →](<Buổi 12 - Ngữ pháp - Have got.md>)
 
 ## Flashcard – Ghi nhớ từ
 
