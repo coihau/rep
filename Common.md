@@ -1,4 +1,4 @@
-# PREP VSTEP A2 – Tổng hợp (Buổi 1–14)
+# PREP VSTEP A2 – Tổng hợp (Buổi 1–15)
 
 _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
 
@@ -28,6 +28,7 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 | [Buổi 12](<Buổi 12 - Ngữ pháp - Have got.md>) | Ngữ pháp | Have got + singular and plural nouns | 18 | 78/85 |
 | [Buổi 13](<Buổi 13 - Phát âm - a dài và o dài.md>) | Cách phát âm | /ɑː/ vs /ɔː/ | 8 | 25/32 |
 | [Buổi 14](<Buổi 14 - Từ vựng - Neighborhood places.md>) | Từ vựng | Neighborhood places | 19 | 80/92 |
+| [Buổi 15](<Buổi 15 - Ngữ pháp - Comparative adjectives.md>) | Ngữ pháp | Comparative adjectives | 10 | 49/53 |
 
 _Kết quả = tổng số câu đúng / tổng số câu của các bài trong buổi (bài viết, bài nói AI chấm tính 1/1)._
 
@@ -121,3 +122,9 @@ _Kết quả = tổng số câu đúng / tổng số câu của các bài trong 
 - **Đọc hiểu & Viết ngắn:** Bài 1: 5/5 · Bài 2: 5/6 · Bài 3: 4/5 · Bài 4: 5/5 · Bài 5: 1/1
 - **Vocab in Action – Từ nền tảng:** Bài 1: 6/6 · Bài 2: 4/5 · Bài 3: 5/5 · Bài 4: 5/5
 - **Vocab Challenge – Từ mở rộng:** Bài 1: 4/5 · Bài 2: 4/5 · Bài 3: 1/5 · Bài 4: 1/1
+
+### [Buổi 15 – Ngữ pháp: Comparative adjectives](<Buổi 15 - Ngữ pháp - Comparative adjectives.md>)
+
+- **Luyện nhận dạng cấu trúc:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 6/6 · Bài 4: 6/6
+- **Luyện có kiểm soát:** Bài 1: 6/6 · Bài 2: 3/6 · Bài 3: 4/5 · Bài 4: 5/5 · Bài 5: 6/6 · Bài 6: 1/1
+- **Viết & Nói tự do:** chưa làm

@@ -2,13 +2,13 @@
 
 > **Dành cho AI đọc trước khi hỗ trợ học viên.** File này tóm tắt điểm mạnh, điểm yếu và các lỗi lặp lại của học viên, rút ra từ kết quả thật trong các file buổi học. Khi giảng bài, ra bài tập hay chấm bài, hãy ưu tiên các mục ở phần "Điểm yếu" và "Ưu tiên luyện tập", và dùng đúng chủ đề, từ vựng đã học.
 >
-> **Cập nhật lần cuối:** 20/12/2026 · **Dữ liệu:** Buổi 1–14 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
+> **Cập nhật lần cuối:** 21/12/2026 · **Dữ liệu:** Buổi 1–15 · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
 
 ## Tổng quan
 
 - **Chương trình:** PREP VSTEP A2, chặng Bản lề (app.prepedu.com). Học xen kẽ ba dạng buổi: Phát âm → Từ vựng → Ngữ pháp.
 - **Học viên:** người Việt, giải thích bằng tiếng Việt sẽ dễ hiểu hơn. Trình độ thực tế khoảng A2: hiểu tốt khi nhận diện và chọn đáp án, yếu hơn khi phải tự tạo câu (viết, nói, sắp xếp câu).
-- **Tổng kết quả:** 1063/1240 câu đúng (≈ 86%).
+- **Tổng kết quả:** 1112/1293 câu đúng (≈ 86%).
 
 | Buổi | Nội dung | Kết quả | Tỷ lệ |
 |---|---|---|---|
@@ -26,8 +26,9 @@
 | 12 | Ngữ pháp Have got + danh từ số ít/số nhiều | 78/85 | 92% |
 | 13 | Phát âm /ɑː/ vs /ɔː/ | 25/32 | 78% |
 | 14 | Từ vựng Neighborhood places | 80/92 | 87% |
+| 15 | Ngữ pháp Comparative adjectives (chưa làm Viết & Nói tự do) | 49/53 | 92% |
 
-**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm). Ngữ pháp: Buổi 3 86% → Buổi 6 93% → Buổi 9 88% – nắm chắc cấu trúc am/is/are + V-ing khi chọn đáp án (nhận dạng, điền từ, sửa lỗi, True/False/Not Given đều gần tối đa), nhưng vẫn mất điểm ở sắp xếp câu phức, trả lời câu hỏi bằng câu hoàn chỉnh, viết (59, 61 điểm) và nói (52 điểm). **Buổi 10–11:** phát âm /ʌ/–/ɑː/ tụt còn 70% (Buổi 7: 89%), nghe và nhận âm trong từ còn lẫn; từ vựng Family 83% (Buổi 8: 86%), viết vẫn thiếu rất nhiều từ so với đề (44, 51 điểm). **Buổi 12:** ngữ pháp Have got 92% (Buổi 3: 86% → 6: 93% → 9: 88% → 12: 92%) – chia have/has got theo chủ ngữ, nối vế câu, đọc hiểu đoạn "Ben's big family" đều gần tối đa; mất điểm ở thứ tự nhiều tính từ khi sắp xếp câu, nhận ra câu phủ định (haven't got), T/F/NG, chính tả, và viết (66, 49 điểm) / nói (51 điểm) vẫn thiếu câu theo yêu cầu đề. **Buổi 13–14:** phát âm /ɑː/–/ɔː/ 78% (Buổi 10: 70% → Buổi 13: 78%) – phần Luyện nghe đúng tuyệt đối 11/11 và nhận âm/nhấn câu 10/10, nhưng nói vẫn yếu: trọng âm airport, police 0 điểm; chọn sai âm khi tự đọc câu (stopped, mall); nói tự do 37–45 điểm, chỉ 37–57 từ/phút. Từ vựng Neighborhood places 87% (Buổi 11: 83% → 14: 87%) – nối từ/định nghĩa, điền từ vào đoạn văn, "chọn tất cả" (5/5, trước đó yếu) và sắp xếp câu ở Vocab in Action đều đúng hết; mất điểm ở trả lời ngắn (1/5, thiếu mạo từ/giới từ), sắp xếp câu dài (đảo from…to, tách danh từ ghép) và viết (57, 35 điểm: thiếu từ so với đề).
+**Xu hướng:** tiến bộ đều về phát âm và ngữ pháp. Phát âm từ đơn tăng từ 0–55 điểm (Buổi 1, 4) lên khoảng 90 điểm (Buổi 7). Từ vựng: Buổi 2 83% → Buổi 5 94% → Buổi 8 86% – giảm lại so với Buổi 5; phần nhận diện nghĩa vẫn tốt, điểm mất chủ yếu ở dạng "chọn tất cả" (2/6), sắp xếp câu và bài viết (60, 45 điểm). Ngữ pháp: Buổi 3 86% → Buổi 6 93% → Buổi 9 88% – nắm chắc cấu trúc am/is/are + V-ing khi chọn đáp án (nhận dạng, điền từ, sửa lỗi, True/False/Not Given đều gần tối đa), nhưng vẫn mất điểm ở sắp xếp câu phức, trả lời câu hỏi bằng câu hoàn chỉnh, viết (59, 61 điểm) và nói (52 điểm). **Buổi 10–11:** phát âm /ʌ/–/ɑː/ tụt còn 70% (Buổi 7: 89%), nghe và nhận âm trong từ còn lẫn; từ vựng Family 83% (Buổi 8: 86%), viết vẫn thiếu rất nhiều từ so với đề (44, 51 điểm). **Buổi 12:** ngữ pháp Have got 92% (Buổi 3: 86% → 6: 93% → 9: 88% → 12: 92%) – chia have/has got theo chủ ngữ, nối vế câu, đọc hiểu đoạn "Ben's big family" đều gần tối đa; mất điểm ở thứ tự nhiều tính từ khi sắp xếp câu, nhận ra câu phủ định (haven't got), T/F/NG, chính tả, và viết (66, 49 điểm) / nói (51 điểm) vẫn thiếu câu theo yêu cầu đề. **Buổi 13–14:** phát âm /ɑː/–/ɔː/ 78% (Buổi 10: 70% → Buổi 13: 78%) – phần Luyện nghe đúng tuyệt đối 11/11 và nhận âm/nhấn câu 10/10, nhưng nói vẫn yếu: trọng âm airport, police 0 điểm; chọn sai âm khi tự đọc câu (stopped, mall); nói tự do 37–45 điểm, chỉ 37–57 từ/phút. Từ vựng Neighborhood places 87% (Buổi 11: 83% → 14: 87%) – nối từ/định nghĩa, điền từ vào đoạn văn, "chọn tất cả" (5/5, trước đó yếu) và sắp xếp câu ở Vocab in Action đều đúng hết; mất điểm ở trả lời ngắn (1/5, thiếu mạo từ/giới từ), sắp xếp câu dài (đảo from…to, tách danh từ ghép) và viết (57, 35 điểm: thiếu từ so với đề). **Buổi 15:** so sánh hơn 92% (ngữ pháp: Buổi 9 88% → 12 92% → 15 92%, riêng Buổi 15 chưa gồm Viết & Nói tự do); chọn và biến đổi tính từ đúng hết, mất điểm chủ yếu ở T/F/NG (3/6); viết 67 điểm.
 
 ## Điểm mạnh
 
@@ -41,6 +42,7 @@
 - **Trọng âm từ hai âm tiết** phần lớn đạt 100 điểm (FRIENDly, ACTive, BATHroom…).
 - **Buổi 13 – nghe và nhận âm /ɑː/ vs /ɔː/:** nối từ với phiên âm (shop /ʃɑːp/, hall /hɔːl/, mall /mɔːl/, hospital, doctor) đúng hết; chọn từ chứa /ɑː/ hoặc /ɔː/ 10/10; chọn từ nhấn mạnh trong câu 5/5; nhận âm của shop, hall, hospital, before, doctor 5/5; trọng âm hospital và restaurant 100 điểm.
 - **Buổi 14 – Neighborhood places:** chọn địa điểm theo ngữ cảnh (flashcard) 6/6; nối từ – định nghĩa 5/5; điền từ vào đoạn văn từ danh sách 6/6; **"chọn tất cả" địa điểm trong khu phố 5/5** (lỗi lặp lại ở Buổi 8–9 lần này không còn); sắp xếp câu ở Vocab in Action 5/5 (kể cả câu phủ định "We don't have a park…" và câu hỏi "Is there a museum…?"); đọc hiểu "My Busy Neighborhood" 5/5.
+- **Buổi 15 – So sánh hơn:** tính từ ngắn (-er), dài (more) và bất quy tắc (better, worse, farther) đúng hết; nhận dạng cấu trúc 24/24; điền từ và chọn dạng đúng 11/11; đọc hiểu trắc nghiệm 6/6.
 
 ## Điểm yếu và lỗi lặp lại
 
@@ -83,6 +85,7 @@
 - Buổi 11 (5/6): "Mia's aunt gives her money every month" chọn False khi bài không nhắc tiền → **Not Given**.
 - Buổi 12 (10/11): "Ben's uncle has got three children" chọn True khi bài không nói chú có mấy người con → **Not Given** (vẫn lặp lại: chọn True/False khi bài không nhắc đến số lượng).
 - Buổi 14 (5/6): "Sam's family visits the zoo every weekend" chọn True, đúng là **Not Given** (bài chỉ nói rạp phim ở gần sở thú, không nói gia đình đi sở thú; vẫn lặp lại: chọn True khi chỉ có chi tiết liên quan). Đúng: "supermarket next to the bakery" → False (bài nói "Across the road"), "hospital very old" → False ("modern"), "cakes only in the afternoon" → Not Given.
+- Buổi 15 (3/6, vẫn lặp lại): "Leo prefers the shopping mall" chọn True → **False** (bài: town square is better); "Ella lives in the same neighborhood" chọn True → **Not Given**; "local library is bigger than a university library in another city" chọn Not Given → **True** (in her city = another city).
 
 ### 4. Viết tự do (điểm 44–70, phần lớn dưới mức 70)
 - **Chia động từ:** "I does not"; Buổi 8: "he always share" → **shares**, "he had" (đang tả hiện tại) → **has**, "He has are blue eyes" → **He has blue eyes**.
@@ -109,6 +112,8 @@
 - **Buổi 14 – trả lời ngắn (1/5):** nội dung đúng nhưng thiếu mạo từ/giới từ so với đáp án chuẩn: "small art gallery" → **a small art gallery**; "borrow a book" → **to borrow a book**; "direction to the theatre" → **the direction to the theatre**; "quiet countryside" → **in the quiet countryside** (khi đề yêu cầu trả lời "Where…?", "Why…?" nên dùng giới từ/to).
 - **Nhận xét AI chấm (Buổi 14):** viết 57 điểm (55 từ, 8 lỗi, checklist 0/3: thiếu 1 câu hoạt động ở công viên, sửa "In sometimes go", mạch câu thiếu dấu chấm); viết 35 điểm (36 từ, 10 lỗi, checklist 0/2: chưa so sánh và chưa giải thích vì sao cộng đồng quan tâm).
 - **Nhận xét AI chấm (Buổi 11):** 44 điểm (33/60–80 từ, checklist 0/4); 51 điểm (57/90–120 từ, checklist 0/3). Cần thêm chi tiết: tuổi, nghề, sở thích, hoạt động chung.
+- **Buổi 15 – viết (67, Đạt):** đủ 3 câu, 3 tính từ so sánh hơn; "Aloso" → **Also,**; "than local supermarket / library" → **than the local supermarket / the library**; so sánh nhiều nơi thay vì một cặp. AI chấm: 4 lỗi, 1 điểm cần cải thiện; nên nối bằng Also, However, In addition; checklist 0/4.
+- **Buổi 15 – sắp xếp câu:** "has more cakes delicious" → **has more delicious cakes** (tính từ đứng trước danh từ, vẫn lặp lại).
 
 ### 5. Nói tự do (điểm 37–58)
 - **Buổi 13 (37, 41, 45 điểm, đều Chưa đạt):** tốc độ 37, 56, 57 từ/phút (nên 100–150); câu 1 chỉ liệt kê từ ("Hospital coffee house shop."), câu 2 "At the more I buy new clothes" (nhận "mall" thành "more"), câu 3 chưa nói quán ở đâu và gọi gì. AI cho là chưa có từ chứa âm đề yêu cầu (/ɑː/ ở câu 1, /ɔː/ ở câu 2); gợi ý dùng park, farm, ball, walk, store. Cần nói thành câu đầy đủ (S + V + nơi chốn) và cố ý đưa vào từ chứa âm của đề.
@@ -217,13 +222,19 @@
 - Trả lời ngắn 1/5 vì thiếu mạo từ/giới từ (a small art gallery, to borrow a book, in the quiet countryside).
 - Viết 57 (Đạt, 55 từ) và 35 (Chưa đạt, 36 từ): nhiều lỗi chính tả/chia động từ, thiếu so sánh và lý do theo đề. Nhận xét AI chấm: checklist 0/3 và 0/2.
 
+### Buổi 15 – Ngữ pháp Comparative adjectives · 49/53 (92%)
+- Dạng so sánh hơn nắm chắc: nhận dạng 24/24, điền từ và chọn dạng đúng 11/11.
+- Sai 4 câu: 3 câu T/F/NG và 1 câu sắp xếp (more delicious cakes).
+- Viết 67 (Đạt): thiếu "the", "Aloso", chưa tập trung vào hai địa điểm.
+- Viết & Nói tự do chưa làm.
+
 ## Đã khắc phục
 
 - Trạng từ tần suất với "to be" (Buổi 8: "Ben always is helpful" → **is always**): không còn sai ở các bài sắp xếp câu Buổi 9, 11, 12.
 
 ## Ưu tiên luyện tập
 
-1. **Viết (đang yếu nhất; Buổi 11: 44, 51; Buổi 12: 66, 49; Buổi 14: 57, 35 điểm):** đạt đủ số từ đề yêu cầu (60–80, 60–100 hoặc 90–120 từ); đếm đủ số câu và đủ loại câu đề yêu cầu (câu phủ định, câu hỏi cho người đọc) trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
+1. **Viết (đang yếu nhất; Buổi 11: 44, 51; Buổi 12: 66, 49; Buổi 14: 57, 35; Buổi 15: 67 điểm):** đạt đủ số từ đề yêu cầu (60–80, 60–100 hoặc 90–120 từ); đếm đủ số câu và đủ loại câu đề yêu cầu (câu phủ định, câu hỏi cho người đọc) trước khi nộp; giữ một nhân vật xuyên suốt; mỗi bài có ít nhất một câu S + be + adj, một câu S + has + adj + noun, một câu because + mệnh đề; tự soát năm điểm: động từ (có "is"/"has" chưa, thêm -s ngôi thứ ba), tính từ sở hữu (his/her), mạo từ (a/an), chính tả, chữ hoa đầu câu.
 2. **Khuôn câu cố định**, luyện bằng sắp xếp câu và tự đặt câu:
    - S + is/are + always + adj · S + always + V(s)
    - S + does not + usually + V · How often + does + S + V?
@@ -233,6 +244,7 @@
    - forget to V / love V-ing / before V-ing
    - S + has/have got + a/an + adj + noun · S + haven't/hasn't got + any + danh từ số nhiều (không thêm "not") · Have/Has + S + got + any…? · a very close-knit and supportive family / three caring and generous aunts (nhiều tính từ: nối bằng and, đứng trước danh từ)
    - am/is/are + not + V-ing + trạng từ (not studying hard enough) · Am/Is/Are + S + V-ing + cụm giới từ + cụm thời gian (right now) · danh từ ghép (school trip, English test)
+   - S + is/are + adj-er / more + adj + than + the + N · has more + adj + noun + than
 3. **"Chọn tất cả":** xét từng phương án một, đánh dấu Đúng/Sai cho cả danh sách rồi mới nộp; không dừng khi đã tìm được 2–3 đáp án.
 4. **Cặp tối thiểu (minimal pairs):** /ɑː/–/ɔː/ (shop/short, hot/hall, stopped/store; trọng âm AIRport, poLICE), /ʌ/–/ɑː/ (cup/car, cut/cart; cousin, mother, uncle đều là /ʌ/), ship/sheep, full/fool, pull/pool, bed/bad, pen/pan. Nghe, nhại theo, tự thu âm. Riêng /æ/: mở miệng rộng, hạ hàm.
 5. **True/False/Not Given theo hai bước:** "Bài có nói đến không, kể cả bằng từ khác?" (không → Not Given) → "Có ngược lại không?" (có → False, không → True).
