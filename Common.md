@@ -28,7 +28,7 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 | [Buổi 12](<Buổi 12 - Ngữ pháp - Have got.md>) | Ngữ pháp | Have got + singular and plural nouns | 18 | 78/85 |
 | [Buổi 13](<Buổi 13 - Phát âm - a dài và o dài.md>) | Cách phát âm | /ɑː/ vs /ɔː/ | 8 | 25/32 |
 | [Buổi 14](<Buổi 14 - Từ vựng - Neighborhood places.md>) | Từ vựng | Neighborhood places | 19 | 80/92 |
-| [Buổi 15](<Buổi 15 - Ngữ pháp - Comparative adjectives.md>) | Ngữ pháp | Comparative adjectives | 10 | 49/53 |
+| [Buổi 15](<Buổi 15 - Ngữ pháp - Comparative adjectives.md>) | Ngữ pháp | Comparative adjectives | 17 | 75/83 |
 
 _Kết quả = tổng số câu đúng / tổng số câu của các bài trong buổi (bài viết, bài nói AI chấm tính 1/1)._
 
@@ -127,4 +127,4 @@ _Kết quả = tổng số câu đúng / tổng số câu của các bài trong 
 
 - **Luyện nhận dạng cấu trúc:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 6/6 · Bài 4: 6/6
 - **Luyện có kiểm soát:** Bài 1: 6/6 · Bài 2: 3/6 · Bài 3: 4/5 · Bài 4: 5/5 · Bài 5: 6/6 · Bài 6: 1/1
-- **Viết & Nói tự do:** chưa làm
+- **Viết & Nói tự do:** Bài 1: 6/6 · Bài 2: 4/6 · Bài 3: 4/5 · Bài 4: 4/5 · Bài 5: 6/6 · Bài 6: 1/1 · Bài 7: 1/1

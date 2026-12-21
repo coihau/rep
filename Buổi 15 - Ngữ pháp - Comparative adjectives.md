@@ -224,4 +224,145 @@ _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. M�
 
 ## Viết & Nói tự do
 
-_Chưa làm (Prep hiện 0/7 bài tại thời điểm trích, 21/12/2026), nên chưa có nội dung._
+### Bài 1. Chọn câu dùng đúng so sánh hơn. _(kết quả: 6/6)_
+
+**Câu 1.** Which sentence is CORRECT?
+- Lựa chọn: A. The new cinema is gooder than the old one. | B. The new cinema is more good than the old one. | C. The new cinema is better than the old one. | D. The new cinema is better the old one.
+- ✅ **Đáp án: The new cinema is better than the old one.**
+- 💡 good → better, có 'than'.
+
+**Câu 2.** Which sentence is CORRECT?
+- Lựa chọn: A. The library is more big than the bookshop. | B. The library is bigger than the bookshop. | C. The library is biggest than the bookshop. | D. The library is bigger the bookshop.
+- ✅ **Đáp án: The library is bigger than the bookshop.**
+- 💡 big ngắn → bigger + than.
+
+**Câu 3.** Which sentence is CORRECT?
+- Lựa chọn: A. The post office is more far than the pharmacy. | B. The post office is farer than the pharmacy. | C. The post office is farthest than the pharmacy. | D. The post office is farther than the pharmacy.
+- ✅ **Đáp án: The post office is farther than the pharmacy.**
+- 💡 far → farther.
+
+**Câu 4.** Which sentence is CORRECT?
+- Lựa chọn: A. The park is more crowded than the square. | B. The park is crowdeder than the square. | C. The park is crowdedest than the square. | D. The park is crowded than the square.
+- ✅ **Đáp án: The park is more crowded than the square.**
+- 💡 crowded dài → more crowded.
+
+**Câu 5.** Which sentence is CORRECT?
+- Lựa chọn: A. This hotel is expensive than that hostel. | B. This hotel is more expensive than that hostel. | C. This hotel is expensiver than that hostel. | D. This hotel is most expensive than that hostel.
+- ✅ **Đáp án: This hotel is more expensive than that hostel.**
+- 💡 expensive dài → more expensive.
+
+**Câu 6.** Which sentence is CORRECT?
+- Lựa chọn: A. The weather today is badder than yesterday. | B. The weather today is more bad than yesterday. | C. The weather today is worst than yesterday. | D. The weather today is worse than yesterday.
+- ✅ **Đáp án: The weather today is worse than yesterday.**
+- 💡 bad → worse.
+
+### Bài 2. Đọc và chọn đáp án. _(kết quả: 4/6)_
+
+📖 **Đoạn văn: Sam's notebook**
+
+> My hometown is smaller than my cousin's city, but it is cleaner and quieter. The bus to school is slower than the train, but the train is more expensive. Our supermarket is bigger than the market in my cousin's town, and the prices are better too.
+
+**Câu 1.** Sam's hometown is larger than his cousin's city.
+- ✅ **Đáp án: False**
+- 💡 "smaller than my cousin's city".
+
+**Câu 2.** The train is cheaper than the bus.
+- ✅ **Đáp án: False**
+- 💡 "the train is more expensive".
+
+**Câu 3.** Sam's hometown has more people than his cousin's city.
+- ✅ **Đáp án: Not Given**
+- 💡 Không có thông tin về dân số.
+
+**Câu 4.** The supermarket in Sam's town is bigger than the market in his cousin's town.
+- ✅ **Đáp án: True**
+- 💡 "Our supermarket is bigger…"
+
+**Câu 5.** The bus is faster than the train.
+- ✅ **Đáp án: False** — _(bạn chọn: Not Given)_
+- 💡 "The bus to school is slower than the train".
+
+**Câu 6.** Sam's cousin lives in a village.
+- ✅ **Đáp án: False** — _(bạn chọn: Not Given)_
+- 💡 Prep giải thích: cousin sống ở town (thị trấn), không phải village (làng).
+
+### Bài 3. Sắp xếp các từ thành câu so sánh hơn đúng. _(kết quả: 4/5)_
+
+**Câu 1.**
+- Các từ: office / The / farther / is / the / pharmacy. / post / than
+- ✅ **Đáp án: The post office is farther than the pharmacy.**
+- 💡 far → farther / further.
+
+**Câu 2.**
+- Các từ: supermarket / than / is / This / local / market. / the / cheaper
+- ✅ **Đáp án: This supermarket is cheaper than the local market.** — _(bạn chọn: This local supermarket is cheaper than the market.)_
+- 💡 cheap → cheaper; "local" đứng trước "market".
+
+**Câu 3.**
+- Các từ: than / more / comfortable / is / The / theatre. / cinema / the
+- ✅ **Đáp án: The cinema is more comfortable than the theatre.**
+- 💡 comfortable dài → more comfortable.
+
+**Câu 4.**
+- Các từ: art / zoo. / than / interesting / more / The / is / gallery / the
+- ✅ **Đáp án: The art gallery is more interesting than the zoo.**
+- 💡 interesting dài → more interesting.
+
+**Câu 5.**
+- Các từ: My / school. / school / worse / old / than / is / the / new
+- ✅ **Đáp án: My new school is worse than the old school.**
+- 💡 bad → worse.
+
+### Bài 4. Viết dạng so sánh hơn đúng. _(kết quả: 4/5)_
+
+1. busy → ✅ **busier**
+2. expensive → ✅ **more expensive**
+3. delicious → ✅ **more delicious** _(bạn viết: more dilicious)_
+4. peaceful → ✅ **more peaceful**
+5. good → ✅ **better**
+
+### Bài 5. Tìm câu có lỗi về so sánh hơn. _(kết quả: 6/6)_
+
+**Câu 1.** Which sentence has a MISTAKE?
+- Lựa chọn: A. The library is quieter than the gym. | B. The restaurant is more crowded than the bakery. | C. The new bridge is more longer than the old one. | D. The hospital is bigger than the clinic.
+- ✅ **Đáp án: The new bridge is more longer than the old one.**
+- 💡 Không dùng 'more' cùng -er: longer.
+
+**Câu 2.** Which sentence has a MISTAKE?
+- Lựa chọn: A. The zoo is interestinger than the museum. | B. The zoo is more expensive than the park. | C. The zoo is bigger than the park. | D. The zoo is farther than the station.
+- ✅ **Đáp án: The zoo is interestinger than the museum.**
+- 💡 Tính từ dài: more interesting.
+
+**Câu 3.** Which sentence has a MISTAKE?
+- Lựa chọn: A. The bus is slower than the train. | B. The bus is cheaper than the train. | C. The bus is more convenient than the train. | D. The bus is more good than the train.
+- ✅ **Đáp án: The bus is more good than the train.**
+- 💡 good → better.
+
+**Câu 4.** Which sentence has a MISTAKE?
+- Lựa chọn: A. The new mall is much bigger than the old one. | B. The new mall is modernest than the old one. | C. The new mall is cleaner than the old one. | D. The new mall is more crowded than the old one.
+- ✅ **Đáp án: The new mall is modernest than the old one.**
+- 💡 modern → more modern.
+
+**Câu 5.** Which sentence has a MISTAKE?
+- Lựa chọn: A. The park near my house is quieter than the park near Leo's house. | B. My street is noisier at night than in the morning. | C. This hotel room is more small than the other one. | D. The new bakery is busier than the old one.
+- ✅ **Đáp án: This hotel room is more small than the other one.**
+- 💡 small ngắn → smaller.
+
+**Câu 6.** Which sentence has a MISTAKE?
+- Lựa chọn: A. The city centre is farther from my home than the beach. | B. The city centre is more crowded than the countryside. | C. The city centre is badder than last year. | D. The city centre is noisier than my village.
+- ✅ **Đáp án: The city centre is badder than last year.**
+- 💡 bad → worse.
+
+### Bài 6. Viết đoạn 4–5 câu so sánh khu phố của bạn với một khu phố khác. _(kết quả: 1/1)_
+
+**Câu 1.** Write a 4–5 sentence paragraph comparing your neighborhood to another neighborhood you know (real or imagined). Use at least 4 different comparative adjectives, including: one short adjective with -er, one long adjective with 'more', and one irregular form (better/worse/farther).
+- ✍️ Bài làm của bạn: My neighborhood is better than that one. There is a new libray in my neighborhood. The supermarket is more expensive than local supermarket. However cake is cheaper than the supermarket.
+- 🎤 Điểm bạn đạt: 64/100 (Đạt)
+- 📝 Nhận xét của AI: đủ 4 câu và có so sánh hai khu phố, nhưng mới dùng 3 tính từ (better, more expensive, cheaper) trong khi đề yêu cầu ít nhất 4; gợi ý thêm "My neighborhood is quieter than that one." Checklist 0/4.
+
+### Bài 7. Nói 40–50 giây so sánh hai địa điểm yêu thích trong khu phố. _(kết quả: 1/1)_
+
+**Câu 1.** Record yourself for 40–50 seconds comparing two favourite places in your neighborhood. Use at least 3 comparative adjectives from different categories (short + -er, more + long, irregular).
+- 🗣️ Bản ghi câu trả lời: I love the park and the shopping mall near my house. The park is bigger than the mall and is much quieter. However, the more more modern, and the shops are more interesting. In hot weather, the small is better than the park because it has air conditioning. But on sunny days, the park is more beautiful,
+- 🎤 Điểm bạn đạt: 65/100 (Đạt)
+- 📝 Nhận xét của AI: tốc độ 83 từ/phút (nên 100–150). Trả lời đúng câu hỏi nhưng chưa đạt hết yêu cầu (chưa dùng từ nào trong 3 từ cho sẵn); nên kéo dài câu trả lời và thêm một chi tiết cụ thể. Checklist 0/4.
