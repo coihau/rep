@@ -2,7 +2,7 @@
 
 _Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
 
-[← Buổi 14](<Buổi 14 - Từ vựng - Neighborhood places.md>) · [Tổng hợp](Common.md)
+[← Buổi 14](<Buổi 14 - Từ vựng - Neighborhood places.md>) · [Tổng hợp](Common.md) · [Buổi 16 →](<Buổi 16 - Phát âm - Nguyên âm đôi ei ai oi.md>)
 
 ## Luyện nhận dạng cấu trúc
 
