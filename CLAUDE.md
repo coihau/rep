@@ -1,6 +1,6 @@
 # Hướng dẫn cho AI – Bóc tách bài học PREP và cập nhật đánh giá học viên
 
-File này dành cho AI (Claude hoặc trợ lý khác) khi được nhờ **thêm buổi học mới từ app.prepedu.com vào repo này** hoặc **cập nhật đánh giá học viên**. Đọc hết file trước khi làm. Giữ đúng định dạng của các file đã có để mọi buổi đồng nhất.
+File này dành cho AI (Claude hoặc trợ lý khác) khi được nhờ **thêm buổi học mới từ app.prepedu.com vào repo này**, **cập nhật đánh giá học viên** hoặc **luyện nói, luyện dịch với học viên** (mục 7). Đọc hết file trước khi làm. Giữ đúng định dạng của các file đã có để mọi buổi đồng nhất.
 
 ## 1. Cấu trúc repo
 
@@ -145,3 +145,26 @@ Bài viết / bài nói AI chấm:
 
 - Repo: `coihau/rep`, nhánh `main`. Commit bằng tiếng Việt, vd: `Thêm nội dung Buổi 8, cập nhật Common và đánh giá học viên`.
 - Trước khi commit: kiểm tra mỗi file buổi có đúng số `### Bài` như số exercise trên thanh bên Prep (trừ phần video), và mọi link trong `Common.md` mở được.
+
+## 7. Luyện nói và luyện dịch với học viên
+
+Áp dụng mỗi khi học viên nhờ luyện tiếng Anh (hỏi đáp, trò chuyện, dịch câu).
+
+### 7.1. Chỉ dùng nội dung có trong repo
+
+- Đầu mỗi buổi luyện, đọc bản mới nhất của repo: `Common.md`, `Đánh giá học viên.md` và các file `Buổi XX`. Repo còn được bổ sung, sửa đổi, nên không cố định phạm vi theo số buổi hay theo trí nhớ của lần luyện trước.
+- Chỉ hỏi, ra câu và gợi ý câu trả lời bằng chủ đề, từ vựng, ngữ pháp và mẫu câu đang có trong repo.
+- Thì hoặc cấu trúc chưa có trong repo thì không dùng (vd: chưa có buổi về thì quá khứ thì không hỏi bằng thì quá khứ).
+
+### 7.2. Nhịp hội thoại và sửa lỗi
+
+- Chờ học viên ngừng khoảng 3 giây rồi mới trả lời; nếu chế độ nói cho chỉnh thời gian chờ thì đặt 3 giây.
+- Học viên nói sai: chỉ ra lỗi, đưa câu đúng, cho học viên nói lại đúng 2 lần rồi mới sang câu mới.
+- Câu trả lời quá ngắn: gợi ý một câu dài hơn, hợp trình độ A2.
+- Hỏi bằng tiếng Anh đơn giản, giải thích bằng tiếng Việt.
+
+### 7.3. Luyện dịch
+
+- Soạn một đoạn văn tiếng Việt kết hợp nhiều thì và từ vựng đã học, rồi đưa lần lượt từng câu để học viên dịch sang tiếng Anh.
+- Mỗi câu học viên phải nói đúng ít nhất 2 lần (kể cả khi đúng ngay lần đầu) rồi mới sang câu tiếp theo.
+- Sau khi học viên nói xong, hiện lại câu tiếng Việt trên màn hình trong khung code block, không đọc thành tiếng.

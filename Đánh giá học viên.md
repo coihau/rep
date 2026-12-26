@@ -267,6 +267,7 @@
 
 ## Hướng dẫn cho AI khi hỗ trợ
 
+- Khi luyện nói hoặc luyện dịch: làm theo mục 7 trong [CLAUDE.md](CLAUDE.md), và chỉ gợi ý nội dung đang có trong repo.
 - Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh đơn giản ở mức A2, dùng tên nhân vật và chủ đề quen thuộc (Mia, Ben, Leo, Ella, Sam, Alex; trường học, nhà cửa, bạn bè, con người, gia đình và khu phố).
 - Khi ra bài, trộn các lỗi lặp lại ở trên vào bài mới; ưu tiên dạng sắp xếp câu, True/False/Not Given và viết 3–5 câu.
 - Khi chấm bài viết hoặc bài nói, chỉ rõ từng lỗi theo các nhóm ở phần "Điểm yếu" và đưa câu sửa hoàn chỉnh.
