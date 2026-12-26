@@ -167,4 +167,4 @@ Bài viết / bài nói AI chấm:
 
 - Soạn một đoạn văn tiếng Việt kết hợp nhiều thì và từ vựng đã học, rồi đưa lần lượt từng câu để học viên dịch sang tiếng Anh.
 - Mỗi câu học viên phải nói đúng ít nhất 2 lần (kể cả khi đúng ngay lần đầu) rồi mới sang câu tiếp theo.
-- Sau khi học viên nói xong, hiện lại câu tiếng Việt trên màn hình trong khung code block, không đọc thành tiếng.
+- **Bắt buộc:** sau khi học viên nói, luôn đưa lại câu tiếng Việt đang luyện trong khối code (```) để hiện trên màn hình mà giọng đọc không đọc lại. Áp dụng ở mọi lượt: khi khen, khi sửa lỗi và khi yêu cầu nói lại. Câu mới chỉ đọc một lần lúc đưa ra; không viết lại câu đó ngoài khối code.
