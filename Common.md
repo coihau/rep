@@ -1,6 +1,8 @@
-# PREP VSTEP A2 – Tổng hợp (Buổi 1–16)
+# PREP VSTEP A2 – Tổng hợp (Buổi 1–21 và 56)
 
-_Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt._
+_Trích từ app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Mỗi câu ghi đáp án đúng; câu nào bạn làm sai thì ghi kèm lựa chọn của bạn. Phần nói (AI chấm) ghi điểm bạn đạt. Từ Buổi 16, đề bài và giải thích được tóm tắt bằng lời khác, chỉ ghi chi tiết các câu làm sai và bài viết, bài nói._
+
+_Buổi 56 là bài ôn tập đã làm sớm; Buổi 22–55 chưa học nên chưa có trong repo._
 
 Mỗi buổi học nằm trong một file riêng. File này là mục lục và tổng hợp kết quả của tất cả các buổi.
 
@@ -30,6 +32,12 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 | [Buổi 14](<Buổi 14 - Từ vựng - Neighborhood places.md>) | Từ vựng | Neighborhood places | 19 | 80/92 |
 | [Buổi 15](<Buổi 15 - Ngữ pháp - Comparative adjectives.md>) | Ngữ pháp | Comparative adjectives | 17 | 75/83 |
 | [Buổi 16](<Buổi 16 - Phát âm - Nguyên âm đôi ei ai oi.md>) | Cách phát âm | /eɪ/, /aɪ/, /ɔɪ/ | 8 | 7/13 |
+| [Buổi 17](<Buổi 17 - Từ vựng - Food and meals.md>) | Từ vựng | Food and meals | 21 | 62/85 |
+| [Buổi 18](<Buổi 18 - Ngữ pháp - Countable and uncountable nouns.md>) | Ngữ pháp | Countable and uncountable nouns | 14 | 52/66 |
+| [Buổi 19](<Buổi 19 - Phát âm - Nguyên âm đôi ou au.md>) | Cách phát âm | /oʊ/, /aʊ/ | 6 | 26/35 |
+| [Buổi 20](<Buổi 20 - Từ vựng - Sports and games.md>) | Từ vựng | Sports and games | 20 | 72/87 |
+| [Buổi 21](<Buổi 21 - Ngữ pháp - Should for advice.md>) | Ngữ pháp | Should / shouldn’t for advice | 17 | 72/84 |
+| [Buổi 56](<Buổi 56 - Ngữ pháp - Ôn tập tổng hợp 01.md>) | Ngữ pháp | Ôn tập tổng hợp 01 (Topics 1–5) | 9 | 26/28 |
 
 _Kết quả = tổng số câu đúng / tổng số câu của các bài trong buổi (bài viết, bài nói AI chấm tính 1/1)._
 
@@ -134,3 +142,42 @@ _Kết quả = tổng số câu đúng / tổng số câu của các bài trong 
 
 - **Luyện nghe – Phân biệt âm:** Bài 1: 1/1 · Bài 2: 1/1 · Bài 3: 1/1
 - **Luyện nói – AI chấm:** Bài 1: 1/1 · Bài 2: 1/6 · Bài 3: 1/1 · Bài 4: 1/1 · Bài 5: 0/1
+
+### [Buổi 17 – Từ vựng: Food and meals](<Buổi 17 - Từ vựng - Food and meals.md>)
+
+- **Flashcard – Ghi nhớ từ:** Bài 1: 5/5 · Bài 2: 7/8
+- **Luyện nhận diện từ:** Bài 1: 5/5 · Bài 2: 3/3 · Bài 3: 5/5 · Bài 4: 1/1
+- **Đọc hiểu & Viết ngắn:** Bài 1: 3/5 · Bài 2: 5/6 · Bài 3: 2/5 · Bài 4: 3/6 · Bài 5: 3/4 · Bài 6: 1/1
+- **Vocab in Action – Từ nền tảng:** Bài 1: 4/4 · Bài 2: 2/4 · Bài 3: 3/4
+- **Vocab Challenge – Từ mở rộng:** Bài 1: 2/3 · Bài 2: 1/4 · Bài 3: 3/6 · Bài 4: 2/4 · Bài 5: 1/1 · Bài 6: 1/1
+
+### [Buổi 18 – Ngữ pháp: Countable and uncountable nouns](<Buổi 18 - Ngữ pháp - Countable and uncountable nouns.md>)
+
+- **Luyện nhận dạng cấu trúc:** Bài 1: 3/6 · Bài 2: 4/6 · Bài 3: 4/6 · Bài 4: 5/5
+- **Luyện có kiểm soát:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 5/6 · Bài 4: 1/1
+- **Viết & Nói tự do:** Bài 1: 5/6 · Bài 2: 3/5 · Bài 3: 4/5 · Bài 4: 4/6 · Bài 5: 1/1 · Bài 6: 1/1
+
+### [Buổi 19 – Cách phát âm: Diphthongs /oʊ/ and /aʊ/](<Buổi 19 - Phát âm - Nguyên âm đôi ou au.md>)
+
+- **Luyện nghe – Phân biệt âm:** Bài 1: 8/8 · Bài 2: 3/6 · Bài 3: 4/6
+- **Luyện nói – AI chấm:** Bài 1: 6/6 · Bài 2: 3/6 · Bài 3: 2/3
+
+### [Buổi 20 – Từ vựng: Sports and games](<Buổi 20 - Từ vựng - Sports and games.md>)
+
+- **Flashcard – Ghi nhớ từ:** Bài 1: 1/1 · Bài 2: 6/6 · Bài 3: 1/1
+- **Luyện nhận diện từ:** Bài 1: 5/5 · Bài 2: 3/3 · Bài 3: 5/5 · Bài 4: 2/4
+- **Đọc hiểu & Viết ngắn:** Bài 1: 6/6 · Bài 2: 4/6 · Bài 3: 4/5 · Bài 4: 5/6 · Bài 5: 1/1
+- **Vocab in Action – Từ nền tảng:** Bài 1: 4/6 · Bài 2: 5/5 · Bài 3: 3/4 · Bài 4: 4/5
+- **Vocab Challenge – Từ mở rộng:** Bài 1: 5/6 · Bài 2: 4/5 · Bài 3: 3/6 · Bài 4: 1/1
+
+### [Buổi 21 – Ngữ pháp: Should / shouldn’t for advice](<Buổi 21 - Ngữ pháp - Should for advice.md>)
+
+- **Luyện nhận dạng cấu trúc:** Bài 1: 6/6 · Bài 2: 5/6 · Bài 3: 5/6 · Bài 4: 6/6 · Bài 5: 6/6 · Bài 6: 6/6
+- **Luyện có kiểm soát:** Bài 1: 6/6 · Bài 2: 6/6 · Bài 3: 4/6 · Bài 4: 0/5 · Bài 5: 1/1
+- **Viết & Nói tự do:** Bài 1: 5/6 · Bài 2: 4/5 · Bài 3: 4/5 · Bài 4: 6/6 · Bài 5: 1/1 · Bài 6: 1/1
+
+### [Buổi 56 – Ôn tập tổng hợp 01](<Buổi 56 - Ngữ pháp - Ôn tập tổng hợp 01.md>)
+
+- **Ôn tập nhanh:** Bài 1: 1/2 · Bài 2: 3/3 · Bài 3: 4/4 · Bài 4: 4/4 · Bài 5: 3/3
+- **Kiểm tra tổng hợp:** Bài 1: 6/6 · Bài 2: 3/4
+- **Tự đánh giá:** Bài 1: 1/1 · Bài 2: 1/1

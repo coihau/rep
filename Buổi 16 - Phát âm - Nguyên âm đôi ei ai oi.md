@@ -2,7 +2,7 @@
 
 _Ghi chép từ kết quả làm bài trên app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Đề bài và giải thích được tóm tắt lại bằng lời khác; bài làm và điểm là của bạn._
 
-[← Buổi 15](<Buổi 15 - Ngữ pháp - Comparative adjectives.md>) · [Tổng hợp](Common.md)
+[← Buổi 15](<Buổi 15 - Ngữ pháp - Comparative adjectives.md>) · [Tổng hợp](Common.md) · [Buổi 17 →](<Buổi 17 - Từ vựng - Food and meals.md>)
 
 ## Luyện nghe – Phân biệt âm
 
