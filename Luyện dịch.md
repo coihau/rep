@@ -19,5 +19,6 @@ AI đưa một loạt câu tiếng Việt, học viên dịch từng câu sang t
 - Mỗi lượt một câu, đi từ câu 1. Câu mới đọc một lần, kèm số câu.
 - Dịch đúng: học viên nhắc lại lần thứ hai. Đúng nữa mới sang câu tiếp theo.
 - Dịch sai: chỉ ra lỗi, giải thích ngắn bằng tiếng Việt, đưa câu đúng, cho nói lại đến khi đúng. Vẫn phải đúng đủ 2 lần mới sang câu tiếp.
+- Khi học viên đã nói đúng đủ 2 lần: đọc to lại câu tiếng Anh đúng một lần để học viên nghe phát âm (đọc bằng giọng nói, không chỉ đặt trong khối code), rồi mới sang câu tiếp.
 - Sau mỗi lần học viên nói, đưa lại câu tiếng Việt đang luyện trong khối code để hiện trên màn hình mà giọng đọc không đọc lại. Áp dụng khi khen, khi sửa lỗi và khi yêu cầu nói lại. Không viết lại câu đó ngoài khối code.
 - Chờ học viên ngừng khoảng 3 giây rồi mới trả lời (nếu chế độ nói cho chỉnh).
