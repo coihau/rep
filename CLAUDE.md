@@ -9,6 +9,7 @@ File này dành cho AI (Claude hoặc trợ lý khác) khi được nhờ **thê
 | `Buổi XX - <Kỹ năng> - <Chủ đề ngắn>.md` | Nội dung một buổi: câu hỏi, đáp án, lựa chọn sai của học viên, giải thích, bài viết/nói và điểm. |
 | `Common.md` | Mục lục + tổng hợp kết quả mọi buổi. |
 | `Đánh giá học viên.md` | Điểm mạnh, điểm yếu, lỗi lặp lại, ưu tiên luyện tập, nhật ký nhận xét. AI đọc file này trước khi dạy hoặc chấm bài. |
+| `Luyện dịch.md` | Cách làm bài luyện dịch Việt – Anh; từ khóa "luyện dịch". |
 | `CLAUDE.md` | File này. |
 
 Quy trình mỗi lần có buổi mới: **(1) bóc tách nội dung trên Prep → (2) viết file buổi → (3) cập nhật `Common.md` → (4) cập nhật `Đánh giá học viên.md` → (5) commit và push.**
@@ -164,6 +165,8 @@ Bài viết / bài nói AI chấm:
 - Hỏi bằng tiếng Anh đơn giản, giải thích bằng tiếng Việt.
 
 ### 7.3. Luyện dịch
+
+Khi học viên nói từ khóa **"luyện dịch"**: đọc và làm theo [Luyện dịch.md](<Luyện dịch.md>).
 
 - Soạn một đoạn văn tiếng Việt kết hợp nhiều thì và từ vựng đã học, rồi đưa lần lượt từng câu để học viên dịch sang tiếng Anh.
 - Mỗi câu học viên phải nói đúng ít nhất 2 lần (kể cả khi đúng ngay lần đầu) rồi mới sang câu tiếp theo.
