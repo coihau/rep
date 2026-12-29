@@ -14,7 +14,7 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 
 ## Tài liệu tham khảo
 
-- [Đề minh họa tiếng Anh bậc 2 (A2) – bản tóm lược định dạng](<Tham khảo - Đề minh họa tiếng Anh bậc 2 A2.md>)
+- [Đề thi minh họa tiếng Anh bậc 2 (A2), theo Quyết định 1482](<Tham khảo - Đề minh họa tiếng Anh bậc 2 A2.md>)
 
 ## Danh sách buổi học
 
