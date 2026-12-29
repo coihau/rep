@@ -12,6 +12,10 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 
 **Ký hiệu trong các file:** ✅ đáp án đúng · _(bạn chọn: …)_ lựa chọn của bạn ở câu làm sai · 💡 giải thích · ✍️ bài viết của bạn · 🗣️ bản ghi bài nói · 🎤 điểm AI chấm · 📝 nhận xét của AI
 
+## Tài liệu tham khảo
+
+- [Đề minh họa tiếng Anh bậc 2 (A2) – bản tóm lược định dạng](<Tham khảo - Đề minh họa tiếng Anh bậc 2 A2.md>)
+
 ## Danh sách buổi học
 
 | Buổi | Kỹ năng | Chủ đề | Số bài | Kết quả |
