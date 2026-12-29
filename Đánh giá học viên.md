@@ -2,13 +2,13 @@
 
 > **Dành cho AI đọc trước khi hỗ trợ học viên.** File này tóm tắt điểm mạnh, điểm yếu và các lỗi lặp lại của học viên, rút ra từ kết quả thật trong các file buổi học. Khi giảng bài, ra bài tập hay chấm bài, hãy ưu tiên các mục ở phần "Điểm yếu" và "Ưu tiên luyện tập", và dùng đúng chủ đề, từ vựng đã học.
 >
-> **Cập nhật lần cuối:** 29/12/2026 · **Dữ liệu:** Buổi 1–21 và Buổi 56 (ôn tập; Buổi 22–55 chưa học) · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
+> **Cập nhật lần cuối:** 29/12/2026 · **Dữ liệu:** Buổi 1–23 và Buổi 56 (ôn tập; Buổi 24–55 chưa học) · Chi tiết từng câu: xem [Common.md](Common.md) và các file `Buổi XX`.
 
 ## Tổng quan
 
 - **Chương trình:** PREP VSTEP A2, chặng Bản lề (app.prepedu.com). Học xen kẽ ba dạng buổi: Phát âm → Từ vựng → Ngữ pháp.
 - **Học viên:** người Việt, giải thích bằng tiếng Việt sẽ dễ hiểu hơn. Trình độ thực tế khoảng A2: hiểu tốt khi nhận diện và chọn đáp án, yếu hơn khi phải tự tạo câu (viết, nói, sắp xếp câu).
-- **Tổng kết quả:** 1455/1721 câu đúng (≈ 85%).
+- **Tổng kết quả:** 1548/1844 câu đúng (≈ 84%).
 
 | Buổi | Nội dung | Kết quả | Tỷ lệ |
 |---|---|---|---|
@@ -33,14 +33,16 @@
 | 19 | Phát âm /oʊ/, /aʊ/ | 26/35 | 74% |
 | 20 | Từ vựng Sports and games | 72/87 | 83% |
 | 21 | Ngữ pháp Should / shouldn't | 72/84 | 86% |
+| 22 | Phát âm /p/ vs /b/, /t/ vs /d/ | 27/36 | 75% |
+| 23 | Từ vựng Television and free time | 66/87 | 76% |
 | 56 | Ôn tập tổng hợp 01 (Topics 1–5) | 26/28 | 93% |
 
 **Xu hướng (so theo từng kỹ năng):**
-- **Phát âm:** 75% → 66% → 89% → 70% → 78% → 54% → **74%** (Buổi 1, 4, 7, 10, 13, 16, 19). Buổi 19 tiến bộ rõ ở thu âm từ đơn (6/6, so với 1/6 ở Buổi 16); còn yếu khi đọc cả câu và nói.
-- **Từ vựng:** 83% → 94% → 86% → 83% → 87% → **73% → 83%** (Buổi 2, 5, 8, 11, 14, 17, 20). Buổi 17 thấp nhất trong các buổi từ vựng: sắp xếp câu, "chọn câu dùng sai", "chọn tất cả".
+- **Phát âm:** 75% → 66% → 89% → 70% → 78% → 54% → 74% → **75%** (Buổi 1, 4, 7, 10, 13, 16, 19, 22). Buổi 22: đọc câu và trọng âm tốt (13/14), mất điểm vì đọc lại câu hỏi thay vì trả lời (0/5). Buổi 19 tiến bộ rõ ở thu âm từ đơn (6/6, so với 1/6 ở Buổi 16); còn yếu khi đọc cả câu và nói.
+- **Từ vựng:** 83% → 94% → 86% → 83% → 87% → 73% → 83% → **76%** (Buổi 2, 5, 8, 11, 14, 17, 20, 23). Buổi 23 giảm vì "chọn tất cả" với từ mở rộng (2/6) và sắp xếp câu. Buổi 17 thấp nhất trong các buổi từ vựng: sắp xếp câu, "chọn câu dùng sai", "chọn tất cả".
 - **Ngữ pháp:** 86% → 93% → 88% → 92% → 90% → **79% → 86%** (Buổi 3, 6, 9, 12, 15, 18, 21). Buổi 18 (some / any / much / many) thấp nhất trong các buổi ngữ pháp.
 - **Ôn tập Topics 1–5 (Buổi 56):** 93%, kiến thức cũ khi nhận diện vẫn giữ tốt.
-- **Tự viết và nói vẫn là điểm yếu nhất:** viết 0–65 điểm, nói 46–60 điểm ở Buổi 17–21 và 56.
+- **Tự viết và nói vẫn là điểm yếu nhất:** viết 0–65 điểm, nói 0–60 điểm ở Buổi 17–23 và 56.
 
 ## Điểm mạnh
 
@@ -58,6 +60,8 @@
 - **Buổi 16 – nguyên âm đôi:** nhận diện /eɪ/, /aɪ/, /ɔɪ/ qua nghe đúng hết (kể cả "chọn tất cả" từ có /ɔɪ/: boiled, soy, oyster); đọc đoạn 82 điểm, trọng âm từ đạt hết; "fry" 94 điểm.
 - **Buổi 17–21 – đọc hiểu và nhận diện:** từ vựng đồ ăn 14/14 ở phần Nhận diện; T/F/NG đạt tối đa ở Buổi 17 (5/5), 18 (6/6), 20 (5/5), 21 (6/6); phân biệt go / play / do và dụng cụ thể thao "chọn tất cả" 5/5; nhận dạng should / shouldn't 34/36.
 - **Buổi 19 – thu âm từ đơn** /oʊ/, /aʊ/ đạt cả 6 (84–98 điểm); nghe chọn từ điền câu 8/8.
+- **Buổi 22 – /p/, /b/, /t/, /d/:** đọc 6 câu đều đạt (86–100 điểm; "PLEASE PRESS PAUSE…" 100); trọng âm từ 7/8; chọn câu theo hình 5/5; nghe điền từ đúng hết.
+- **Buổi 23 – chủ đề TV:** nhận diện từ 17/18; chọn loại chương trình theo mô tả 6/6; trả lời ngắn theo áp phích 6/6.
 - **Buổi 56 – ôn tập:** Present Simple, sở hữu cách, so sánh hơn, have got, đọc hiểu (6/6) đều ổn.
 
 ## Điểm yếu và lỗi lặp lại
@@ -75,6 +79,7 @@
 - **Buổi 16 – phát âm nguyên âm đôi (yếu mới):** cake 53, plate 58, rice 49, soy 72, boil 74 điểm (chỉ fry đạt, 94). Cần kéo trượt đủ hai âm: /eɪ/, /aɪ/, /ɔɪ/. Đọc đoạn: grape, pie, bake, boil, soy, oil còn cần cải thiện.
 - **Buổi 19 – lẫn /oʊ/ và /aʊ/ khi nhìn chữ:** chọn coach, low, own là /aʊ/ (đều là /oʊ/). Đọc câu chưa đạt: "SHOUT it LOUD" 77, "COACH sees the CROWD" 73, "ROUND three, BOUNCE ONCE" 79.
 - **Buổi 19 – âm cuối khi nói:** "Ben" bị nghe thành "bend", "shouts" thành "shoo", "match" thành "mess" (/æ/ và /tʃ/).
+- **Buổi 22:** trọng âm "popular" 0 điểm (đúng: **POpular**); trong câu còn cần cải thiện drama, popular, tonight, documentary. Khi nói, "pause the show" bị nghe thành "bow the soul" (/p/ chưa bật hơi, /ʃ/), "Why" thành "Wise".
 - **/æ/ (vẫn lặp lại ở Buổi 56):** chọn **bed** cho âm /æ/ (đúng: **bad**).
 
 ### 2. Trật tự từ khi sắp xếp hoặc tự đặt câu
@@ -95,6 +100,7 @@
 - **Buổi 17:** "This recipe ingredients uses five fresh" → **This recipe uses five fresh ingredients**; "Ben homemade pasta loves of the flavor" → **Ben loves the flavor of homemade pasta**; "How many does this portions make recipe?" → **How many portions does this recipe make?**; "The tastes soup really delicious" → **The soup tastes really delicious**; 3 câu bỏ dở.
 - **Buổi 18–19:** "How can you make many sandwiches…" → **How many sandwiches can you make…?**; "The was crowd proud" → **The crowd was proud**; "I own of a new pair trainers" → **I own a new pair of trainers**.
 - **Buổi 20–21:** "a new racket tennis" → **a new tennis racket** (danh từ ghép, vẫn lặp lại); "on Fridays at school" → **at school on Fridays** (vẫn lặp lại); "swims spare time her in" → **swims in her spare time**; "eat much too" → **eat too much**; "try best his" → **try his best**; "warm up to the match" → **before the match**.
+- **Buổi 23 (vẫn lặp lại, sai 7/25 câu):** động từ đứng ngay sau chủ ngữ: "A cameraman the documentary films" → **films the documentary**; tân ngữ trước about: "show about a documentary wild birds" → **show a documentary about wild birds**; "change to the channel a documentary" → **change the channel to a documentary**; danh từ ghép: "checks guide… the TV a programme" → **checks the TV guide before choosing a programme**; "The good of side" → **The good side of … is that + S + V**.
 
 ### 3. Đọc hiểu True / False / Not Given
 - Nhầm **False** với **Not Given** theo cả hai chiều. (Buổi 9: 12/12 câu đúng – tiến bộ.)
@@ -109,6 +115,7 @@
 - Buổi 15 (3/6, vẫn lặp lại): "Leo prefers the shopping mall" chọn True → **False** (bài: town square is better); "Ella lives in the same neighborhood" chọn True → **Not Given**; "local library is bigger than a university library in another city" chọn Not Given → **True** (in her city = another city).
 - Buổi 15, Viết & Nói (4/6): "The bus is faster than the train" chọn Not Given → **False** (bài: slower); "Sam's cousin lives in a village" chọn Not Given → **False** (theo Prep: town ≠ village).
 - Buổi 17: "Ella nấu mì 15 phút" chọn False → **Not Given** (vẫn lặp lại). Buổi 20 (4/6): bài nói câu lạc bộ khác → chọn Not Given (đúng **False**); câu đúng theo bài lại chọn False. Các bài T/F/NG khác ở Buổi 17–21 đều đạt tối đa.
+- Buổi 23 (4/6, vẫn lặp lại): bài không nói nội dung phim nhưng chọn False → **Not Given**; "được đưa gia đình đến" chọn Not Given → **True** (bỏ sót dòng "Who" cuối áp phích).
 
 ### 4. Viết tự do (điểm 0–70, phần lớn dưới mức 70)
 - **Chia động từ:** "I does not"; Buổi 8: "he always share" → **shares**, "he had" (đang tả hiện tại) → **has**, "He has are blue eyes" → **He has blue eyes**.
@@ -142,9 +149,12 @@
 - **Buổi 18 (57, 44):** chuyện đã qua viết ở hiện tại ("i have breakfast"); "surger", "alot", "breads"; "receipt" → **recipe**; thiếu số câu đề yêu cầu (vẫn lặp lại).
 - **Buổi 20–21 (4 bài đều 0 điểm, Prep không hiện nhận xét):** bài quá ngắn (vd đề 60–90 từ chỉ viết khoảng 30); "In my sparetime. I often…", "on weekend", "I was watched" → **I watched**, "prize for win" → **for winning**; "try join to sports class" → **try to join the sports class** (vẫn lặp lại "join to"); "before play" → **before playing** (vẫn lặp lại); "funny game" → **fun**; "Aloso" (vẫn lặp lại từ Buổi 15).
 - **Buổi 56 (60, Đạt):** "foure" (vẫn lặp lại), "docter", "gara", "My grandparent lives in a small countryside" → **My grandparents live in the countryside**; "the local market bigger" → **is bigger**. AI: nhiều câu hơn đề, mới rõ 3/4 từ yêu cầu.
+- **Buổi 23 (58 Đạt, 45 Chưa đạt):** cả hai bài chỉ 3 câu trong khi đề cần 4–5 và 6–8 (vẫn lặp lại); "before go to bed" → **before going** (vẫn lặp lại); "in evening" → **in the evening**; "because is" → **because it is**; "The producer is makes it" → **The producer makes it** (thừa is); "favirote", "entertaning", "catoons". AI: đúng chủ đề, ý có thứ tự; cần thêm câu và lý do; checklist 0/2 và 0/3.
+- **Trả lời ngắn 1–4 từ (Buổi 23: 3/6):** bỏ từ thừa ở đầu ("Was meeting…", "Because her club…"), chép đúng chính tả ("programmers" → **programmes**, "planed" → **planned**).
 - **Trả lời câu hỏi bằng câu đầy đủ (Buổi 21: 0/5, vẫn lặp lại từ Buổi 9, 14):** trả lời "no", "It is great for…", sai chủ ngữ so với câu hỏi, thiếu mạo từ, sai chính tả (befor, swiming, lession).
 
-### 5. Nói tự do (điểm 37–65)
+### 5. Nói tự do (điểm 0–65)
+- **Buổi 22 (5 câu đều 0 điểm):** đọc lại câu hỏi thay vì trả lời. Cần nói câu của mình: My favourite programme is… / I think it is… because… / I usually watch TV… Tốc độ 78–138 từ/phút.
 - **Buổi 13 (37, 41, 45 điểm, đều Chưa đạt):** tốc độ 37, 56, 57 từ/phút (nên 100–150); câu 1 chỉ liệt kê từ ("Hospital coffee house shop."), câu 2 "At the more I buy new clothes" (nhận "mall" thành "more"), câu 3 chưa nói quán ở đâu và gọi gì. AI cho là chưa có từ chứa âm đề yêu cầu (/ɑː/ ở câu 1, /ɔː/ ở câu 2); gợi ý dùng park, farm, ball, walk, store. Cần nói thành câu đầy đủ (S + V + nơi chốn) và cố ý đưa vào từ chứa âm của đề.
 - Buổi 15 (65, Đạt): 83 từ/phút (tiến bộ, vẫn dưới 100–150); "the more more modern" (lặp từ, thiếu chủ ngữ) → **the mall is more modern**; "the small is better" → **the mall is better**; chưa dùng từ cho sẵn; checklist 0/4.
 - Tốc độ khoảng 42 từ/phút (mức tự nhiên 100–150); Buổi 9: 57 từ/phút, có filler word "uh", 52 điểm, checklist 0/3.
@@ -169,10 +179,11 @@
 - Tính cách: helpful / generous; friendly / shy; patient / confident; hard-working / patient.
 - Ngoại hình: curly (xoăn) / blonde (màu tóc); điền đảo eye ↔ good-looking.
 - Dạng "chọn TẤT CẢ đáp án đúng" (Buổi 14: 5/5 – đã tiến bộ, cần theo dõi thêm): trước đó thường bỏ sót đáp án – vẫn lặp lại và nặng hơn ở Buổi 8 (2/6): cả 4 câu sai đều do chọn thiếu (creative, clever; lovely; "He is shy sometimes"; explaining questions). Buổi 9 (5/6): vẫn bỏ sót "Is my mother cooking dinner in the kitchen?" (chỉ chọn câu khẳng định, quên dạng nghi vấn).
-- "Chọn tất cả" vẫn lặp lại ở Buổi 17 (chọn thừa carrot, pan, knife; thiếu grape, snack), 19 (3/6), 20 (thiếu competition).
+- "Chọn tất cả" vẫn lặp lại ở Buổi 17 (chọn thừa carrot, pan, knife; thiếu grape, snack), 19 (3/6), 20 (thiếu competition), 23 (8/16 câu sai: bỏ sót studio, reality show, soap opera episodes; chọn thừa film industry, "see a news", "play a talent show"). Đề có chữ KHÔNG (Buổi 22): chọn ngược play, pause, podcast.
 - Buổi 17: a rich flavor / ~~a big taste~~; bake a pizza / ~~does a pizza~~; please boil / ~~please boiling~~; eat rice / ~~drank rice~~ ("a big taste" và "please boiling" sai cả hai lần trong buổi); chef / photo.
 - Buổi 17: nguyên liệu (garlic, basil, olive oil) khác dụng cụ (pan, knife); trái cây (grape) khác rau củ (carrot); homemade (tự làm) khác at home.
 - Buổi 20–21: skipping / climbing; volleyball / basketball; **go** cycling (không "does cycling"); equipment (dụng cụ) / competition (cuộc thi); fun / funny.
+- Buổi 23: change / watch (a channel); **watch the news**, **watch a talent show** (không see a news, play a talent show); soap opera (phim dài tập, không phải nhạc); studio (nơi quay) / film industry (ngành); programme / programmer.
 
 ### 7. Danh từ đếm được và không đếm được (mới, Buổi 18)
 - Không đếm được đi với **is** và không thêm -s: "There are some bread / cheese" → **There is**; "rices", "two breads" → **rice**, **two loaves of bread**.
@@ -303,6 +314,17 @@
 - Trả lời câu hỏi bằng câu đầy đủ 0/5.
 - Hai bài viết 0 điểm (quá ngắn); nói 58 (Đạt), 42 từ/phút.
 
+### Buổi 22 – Phát âm /p/ vs /b/, /t/ vs /d/ · 27/36 (75%)
+- Đọc câu 6/6 (86–100 điểm), trọng âm 7/8 (popular 0 điểm).
+- Nghe phân biệt 10/12: thiếu "dolphins", đọc sót chữ KHÔNG trong đề; bỏ trống 1 câu trắc nghiệm.
+- Trả lời câu hỏi 0/5: đọc lại câu hỏi. AI: chưa có thông tin của bản thân.
+
+### Buổi 23 – Từ vựng Television and free time · 66/87 (76%)
+- Nhận diện từ 17/18, chọn loại chương trình 6/6.
+- "Chọn tất cả" 8/16, nặng nhất ở từ mở rộng (2/6); sắp xếp câu sai 7/25.
+- T/F/NG 4/6; trả lời ngắn 3/6 vì thừa từ và chính tả.
+- Viết 58 (Đạt), 45 (Chưa đạt): mỗi bài chỉ 3 câu; AI góp ý thêm câu và lý do.
+
 ### Buổi 56 – Ôn tập tổng hợp 01 · 26/28 (93%)
 - Ôn nhanh 15/16 (sai bad/bed), Kiểm tra tổng hợp 9/10 (sai chính tả "studing" → studying).
 - Viết 60 (Đạt): sai chính tả, thiếu "is", chưa đủ từ vựng yêu cầu.
@@ -316,19 +338,20 @@
 
 ## Ưu tiên luyện tập
 
-1. **Viết (yếu nhất; Buổi 20–21 bốn bài 0 điểm):** đủ số từ và số câu trước khi nộp (đếm lại); có đủ loại câu đề yêu cầu (phủ định, câu hỏi); đọc lại một lượt, nhất là khi nhập bằng giọng nói. Soát năm điểm: động từ (có "is"/"has", thêm -s), tính từ sở hữu, mạo từ, chính tả, chữ hoa.
+1. **Viết (yếu nhất; Buổi 20–21 bốn bài 0 điểm, Buổi 23 được 58 và 45):** đủ số từ và số câu trước khi nộp (đếm lại); có đủ loại câu đề yêu cầu (phủ định, câu hỏi); đọc lại một lượt, nhất là khi nhập bằng giọng nói. Soát năm điểm: động từ (có "is"/"has", thêm -s), tính từ sở hữu, mạo từ, chính tả, chữ hoa.
 2. **Đếm được / không đếm được:** There is + không đếm được; There are + số nhiều; How much / How many; some (khẳng định), any (hỏi, phủ định).
-3. **Trả lời câu hỏi bằng câu đầy đủ:** lấy chủ ngữ từ câu hỏi + động từ + thông tin; không trả lời "no" hay một cụm rời.
+3. **Trả lời câu hỏi bằng câu đầy đủ:** lấy chủ ngữ từ câu hỏi + động từ + thông tin; không trả lời "no" hay một cụm rời. Khi nói: không đọc lại câu hỏi (Buổi 22: 0/5).
 4. **Khuôn câu cố định**, luyện bằng sắp xếp câu và tự đặt câu:
    - S + should/shouldn't + V · Should + S + V? · try to V / try V-ing · before V-ing · join the + N
    - S + is/are + always + adj · S + always + V(s) · S + does not + usually + V · How often + does + S + V?
    - There is/are + N + giới từ + the + N · S's + N + is/are + giới từ + the + N
    - S + has/have got + a/an + adj + noun · S + haven't/hasn't got + any + N số nhiều
-   - adj + noun; danh từ ghép đi liền (tennis racket, art gallery); nơi chốn trước thời gian
+   - S + V + tân ngữ + about + N · change the channel to + N · The good side of + N + is that + S + V
+   - adj + noun; danh từ ghép đi liền (tennis racket, art gallery, TV guide); nơi chốn trước thời gian
    - S + is/are + adj-er / more + adj + than + the + N · the most + adj + noun · What + a/an + adj + noun + S + V!
    - am/is/are (+ not) + V-ing · Am/Is/Are + S + V-ing?
-5. **Phát âm:** /oʊ/–/aʊ/ (coach, low, own / crowd, loud), /æ/ (bad, match), âm cuối (/n/, /ts/, /tʃ/), /eɪ/ /aɪ/ /ɔɪ/, /ʌ/–/ɑː/, /ɑː/–/ɔː/, âm dài/ngắn; trọng âm AIRport, poLICE.
-6. **"Chọn tất cả":** đánh dấu Đúng/Sai từng phương án rồi mới nộp.
+5. **Phát âm:** /oʊ/–/aʊ/ (coach, low, own / crowd, loud), /æ/ (bad, match), âm cuối (/n/, /ts/, /tʃ/), /eɪ/ /aɪ/ /ɔɪ/, /ʌ/–/ɑː/, /ɑː/–/ɔː/, âm dài/ngắn; trọng âm AIRport, poLICE, POpular; bật hơi /p/ (pause).
+6. **"Chọn tất cả" (Buổi 23 chỉ 8/16):** đánh dấu Đúng/Sai từng phương án rồi mới nộp.
 7. **True/False/Not Given:** "Bài có nói đến không?" (không → Not Given) → "Có ngược lại không?" (có → False).
 8. **Từ dễ nhầm:** go/play/do; recipe/receipt; fun/funny; bake/boil/eat/drink đúng ngữ cảnh; helpful/generous; patient/confident/hard-working.
 9. **Nói:** đọc to bài viết của mình 2–3 lần trước khi thu; nói câu đầy đủ; hướng tới 100 từ/phút.
@@ -336,7 +359,7 @@
 ## Hướng dẫn cho AI khi hỗ trợ
 
 - Khi luyện nói hoặc luyện dịch: làm theo mục 7 trong [CLAUDE.md](CLAUDE.md), và chỉ gợi ý nội dung đang có trong repo.
-- Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh đơn giản ở mức A2, dùng tên nhân vật và chủ đề quen thuộc (Mia, Ben, Leo, Ella, Sam, Alex; trường học, nhà cửa, bạn bè, con người, gia đình, khu phố, đồ ăn – bữa ăn và thể thao).
+- Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh đơn giản ở mức A2, dùng tên nhân vật và chủ đề quen thuộc (Mia, Ben, Leo, Ella, Sam, Alex; trường học, nhà cửa, bạn bè, con người, gia đình, khu phố, đồ ăn – bữa ăn, thể thao và truyền hình).
 - Khi ra bài, trộn các lỗi lặp lại ở trên vào bài mới; ưu tiên dạng sắp xếp câu, True/False/Not Given và viết 3–5 câu.
 - Khi chấm bài viết hoặc bài nói, chỉ rõ từng lỗi theo các nhóm ở phần "Điểm yếu" và đưa câu sửa hoàn chỉnh.
 - Sau mỗi buổi học mới, cập nhật file này: bảng kết quả, xu hướng, lỗi mới; xoá lỗi đã khắc phục ổn định qua 2 buổi liên tiếp.

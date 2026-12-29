@@ -2,7 +2,7 @@
 
 _Ghi chép từ kết quả làm bài trên app.prepedu.com (chặng Bản lề) – bỏ qua phần video. Đề bài và giải thích được tóm tắt lại bằng lời khác; bài làm và điểm là của bạn._
 
-[← Buổi 20](<Buổi 20 - Từ vựng - Sports and games.md>) · [Tổng hợp](Common.md) · [Buổi 56 →](<Buổi 56 - Ngữ pháp - Ôn tập tổng hợp 01.md>)
+[← Buổi 20](<Buổi 20 - Từ vựng - Sports and games.md>) · [Tổng hợp](Common.md) · [Buổi 22 →](<Buổi 22 - Phát âm - p b và t d.md>)
 
 ## Tóm tắt kiến thức
 

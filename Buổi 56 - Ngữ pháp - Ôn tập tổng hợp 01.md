@@ -2,7 +2,7 @@
 
 _Ghi chép từ kết quả làm bài trên app.prepedu.com (chặng Bản lề). Đề bài và giải thích được tóm tắt lại bằng lời khác; bài làm và điểm là của bạn._
 
-[← Buổi 21](<Buổi 21 - Ngữ pháp - Should for advice.md>) · [Tổng hợp](Common.md)
+[← Buổi 23](<Buổi 23 - Từ vựng - Television and free time.md>) · [Tổng hợp](Common.md)
 
 ## Ôn tập nhanh
 
