@@ -16,6 +16,7 @@ Mỗi buổi học nằm trong một file riêng. File này là mục lục và 
 
 - [Đề thi minh họa tiếng Anh bậc 2 (A2), theo Quyết định 1482](<Tham khảo - Đề minh họa tiếng Anh bậc 2 A2.md>)
 - [Đề mẫu tiếng Anh A2 của CITI English (không phải đề của Bộ)](<Tham khảo - Đề mẫu CITI tiếng Anh A2.md>)
+- [Đề thi chứng chỉ tiếng Anh A2 – Đề 03 (không có đáp án, không có phần Speaking)](<Tham khảo - Đề thi chứng chỉ tiếng Anh A2 - Đề 03.md>)
 
 ## Danh sách buổi học
 
